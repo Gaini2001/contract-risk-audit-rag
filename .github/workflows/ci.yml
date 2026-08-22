@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      OPENAI_API_KEY: "test_key_for_ci"
+      SEC_USER_AGENT: "test/1.0 (test@test.com)"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e . || true
+
+      - name: Validate config & setup
+        run: |
+          python -c "from legal_rag.config import Settings; s = Settings(openai_api_key='test', sec_user_agent='test/1.0 (test@test.com)')"
+
+      - name: Check logging setup
+        run: |
+          python -c "from legal_rag.logging import get_logger; log = get_logger('test'); log.msg('smoke_test')"

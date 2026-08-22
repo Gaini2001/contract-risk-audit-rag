@@ -1,0 +1,3018 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 4202,
+   "blob_id": "8ecec96a344d84bf1249d45d4b747bcbc4c6d69a"
+  },
+  "CUAD_v1/CUAD v1 ReadMe _ Datasheet/CUAD_v1_README.txt": {
+   "size": 26340,
+   "blob_id": "c38b085b4852e1e560eb8471c28c56974c92b69b"
+  },
+  "CUAD_v1/CUAD v1 ReadMe _ Datasheet/Datasheet_for_Contract_Understanding_Atticus_Dataset_(CUAD)_v1.pdf": {
+   "size": 159490,
+   "blob_id": "ae359990cb27ad3da6419aa6fb229d52b87ad1cb"
+  },
+  "CUAD_v1/CUAD_v1.json": {
+   "size": 40128638,
+   "blob_id": "011eb918846f9a049effc2c0ef64f15405064476",
+   "lfs_sha256": "ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae",
+   "lfs_size": 40128638,
+   "xet_hash": "7eda5dd438813d07f327e4ffb284892ba625fce465edbd2d3265d490f48d8cc1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.pdf": {
+   "size": 133922,
+   "blob_id": "e3412e81066f47d8c1a2cc2bd4ae6a26236f1872"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement.pdf": {
+   "size": 134300,
+   "blob_id": "1e53c2006109255503e2f109bef19f55297f9258"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement.pdf": {
+   "size": 217908,
+   "blob_id": "fcb5e18dc5b8efdd57f3afe6cb15c74d27257de5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement.pdf": {
+   "size": 88121,
+   "blob_id": "7165417fe9c005496784f157a9cda54de26e5620"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement.pdf": {
+   "size": 88345,
+   "blob_id": "cf19f4322d20a12dbdf0d0653c453ea37bfedfa8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement.pdf": {
+   "size": 81269,
+   "blob_id": "69b3182d0d250763fccc27f6dae0c8e0cf9e9dcc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/TubeMediaCorp_20060310_8-K_EX-10.1_513921_EX-10.1_Affiliate Agreement.pdf": {
+   "size": 275856,
+   "blob_id": "8a65df74392da45cca8458e4273b1525f9eba0ed"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.pdf": {
+   "size": 80849,
+   "blob_id": "1b43c6257f406e59264f1e0fb9c3caa0c001c321"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2.pdf": {
+   "size": 107292,
+   "blob_id": "3cfddf6ee1c555cd5fc586d3dbc4cd2bf5419e3d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement.pdf": {
+   "size": 109658,
+   "blob_id": "91f7f7c567b26f35ab780206f7fff523c48c9434"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.pdf": {
+   "size": 126438,
+   "blob_id": "0993886ef63ca2ae4e8050434b0890c029c09182"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement.pdf": {
+   "size": 112650,
+   "blob_id": "c2c139eb12c0d6a70079c9b2db996a741c52df89"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement.pdf": {
+   "size": 141144,
+   "blob_id": "52183b5477a5cef585bd42265778fcf389461f06"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/EmbarkComInc_19991008_S-1A_EX-10.10_6487661_EX-10.10_Co-Branding Agreement.pdf": {
+   "size": 115953,
+   "blob_id": "966530ef8bf647084014dac4168c9baa79aa83bc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement.pdf": {
+   "size": 83939,
+   "blob_id": "c3516e18b17f079a170bc046fbd7e4ea73487891"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement.pdf": {
+   "size": 140076,
+   "blob_id": "b48e401f4efe3777f42f3f7c9da2297797a6cae8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement.pdf": {
+   "size": 62746,
+   "blob_id": "7efb38fd9bae7029c6bfb3ebde434fb36f87bcad"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement.pdf": {
+   "size": 193002,
+   "blob_id": "c79eb76b614995487e5301bde0c922de1d32ba95"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/LeadersonlineInc_20000427_S-1A_EX-10.8_4991089_EX-10.8_Co-Branding Agreement.pdf": {
+   "size": 138074,
+   "blob_id": "985c85c4b60724ad0371b29aa2b81264f86c140b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement.pdf": {
+   "size": 47002,
+   "blob_id": "17d62c24548fe3a9d7325c008a2c786a63aad6f1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/MusclepharmCorp_20170208_10-KA_EX-10.38_9893581_EX-10.38_Co-Branding Agreement.pdf": {
+   "size": 275429,
+   "blob_id": "398e68bcd1ae90f52f35ecb9e69d6a533f172960"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement.pdf": {
+   "size": 176956,
+   "blob_id": "b4aa0255e07df4309a1dd0cd5c962cde09c3a91c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/PaperexchangeComInc_20000322_S-1A_EX-10.4_5202103_EX-10.4_Co-Branding Agreement.pdf": {
+   "size": 229986,
+   "blob_id": "14bd074ed0d74e692113762e566a135107c79fd6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1.pdf": {
+   "size": 60048,
+   "blob_id": "d34c30b6dfdeadaaf45088d3c6da605f06f71a17"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2.pdf": {
+   "size": 42174,
+   "blob_id": "d109a0811672c8e086ed2dcb121a3d3c7cf744e9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement3.pdf": {
+   "size": 43389,
+   "blob_id": "d3a013ad7d76270687da3dd2d2033761d85b88e8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement.pdf": {
+   "size": 133944,
+   "blob_id": "01a095bfa788041cf6b270d3135120f28b276b0c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement.pdf": {
+   "size": 169449,
+   "blob_id": "491821c78511e1524e00fd858337d282b8ad6662"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement.pdf": {
+   "size": 213838,
+   "blob_id": "a626c364ce150bdd8a2b08138dc6d20d9162fb08"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement.pdf": {
+   "size": 174829,
+   "blob_id": "1808f99e9b5168d60f3cd1011fb1f131d7ef2fc6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf": {
+   "size": 278409,
+   "blob_id": "669c117f014e9488b05b1bcbc080eceeadc502e6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement.pdf": {
+   "size": 418283,
+   "blob_id": "99167c866c264e4faa602fdba7f9fc46fb424f9b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/ArcaUsTreasuryFund_20200207_N-2_EX-99.K5_11971930_EX-99.K5_Development Agreement.pdf": {
+   "size": 171798,
+   "blob_id": "c225b78d8d03729e223002ac3b55e557fef72c3b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement.pdf": {
+   "size": 159628,
+   "blob_id": "4a60385816398b3a4c2cb1b8ec0225f3b76e4ee0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/CnsPharmaceuticalsInc_20200326_8-K_EX-10.1_12079626_EX-10.1_Development Agreement.pdf": {
+   "size": 150019,
+   "blob_id": "22c793e9290a2fcc3b935737bb045f72c2f00537"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement.pdf": {
+   "size": 364388,
+   "blob_id": "6c7c680ab31c7c6007078810f4bbf9a5722d5d7c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement.pdf": {
+   "size": 262917,
+   "blob_id": "f7755052d9ac7e6dcba2f49957141953886cf8fa"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/ElPolloLocoHoldingsInc_20200306_10-K_EX-10.16_12041700_EX-10.16_Development Agreement.pdf": {
+   "size": 241631,
+   "blob_id": "21feaa6e750d3b72d659f989322108b51214e7bc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/EmeraldHealthBioceuticalsInc_20200218_1-A_EX1A-6 MAT CTRCT_11987205_EX1A-6 MAT CTRCT_Development Agreement.pdf": {
+   "size": 131824,
+   "blob_id": "5e8c3fa6452288836bd33e12c02e35d86be03b4a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement.pdf": {
+   "size": 247649,
+   "blob_id": "26eb4e37ddbc9821d1bbf2ebd1c1967678d8f8ed"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement.pdf": {
+   "size": 292361,
+   "blob_id": "cbb351253d1b338d6c8edf8a287cd8aa928b25ed"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement_Option Agreement.pdf": {
+   "size": 487860,
+   "blob_id": "8bc20ffabeca47c2a6c17428b04e45280013aea2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement.pdf": {
+   "size": 161978,
+   "blob_id": "6eefde63ffbb6a966f5a87f5de737a4fbf41dcb1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement.pdf": {
+   "size": 202726,
+   "blob_id": "5986c20dcd40f2add7d5ce5e1fae9bfa1ac9603d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement.pdf": {
+   "size": 209321,
+   "blob_id": "17114464e1068beb56079c21b8a82b458d753eab"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement.pdf": {
+   "size": 225059,
+   "blob_id": "d8b050dbb3e1309ce0dc381125f093b354081e1e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement.pdf": {
+   "size": 247377,
+   "blob_id": "75cc62960223d83fc9b4f3db89ad3a1aa2457cef"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1.pdf": {
+   "size": 212900,
+   "blob_id": "69490d5edc82a6480c82898d97a525d3a7c919b9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2.pdf": {
+   "size": 182538,
+   "blob_id": "31d16019fc8e99e3de2e52be32522f474208889c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement.pdf": {
+   "size": 529547,
+   "blob_id": "32e923ec24a8966d7f4217f93f6c1722ee6cd90d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/ReedsInc_20191113_10-Q_EX-10.4_11888303_EX-10.4_Development Agreement.pdf": {
+   "size": 187096,
+   "blob_id": "731a98c1552defe63cfb5f67353f26e064908872"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/RevolutionMedicinesInc_20200117_S-1_EX-10.1_11948417_EX-10.1_Development Agreement.pdf": {
+   "size": 500981,
+   "blob_id": "f081b3dd0c098cb45e186fd84bf4fa771ce95576"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement.pdf": {
+   "size": 1008546,
+   "blob_id": "94d1b2ec86b13099f33d023989cec813ffa192f3",
+   "lfs_sha256": "5d01fb18189671a02a1910209a369b02641f6182eeb6b693f708fc53b6cf1b6b",
+   "lfs_size": 1008546,
+   "xet_hash": "ecbf0419e0dc6cad057142be77d447f4221c0487526d80db806ac8758f16d430"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Development/VgrabCommunicationsInc_20200129_10-K_EX-10.33_11958828_EX-10.33_Development Agreement.pdf": {
+   "size": 279563,
+   "blob_id": "2ff5e4ffa412de6638753cfa3581f30eb2b48691"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement.pdf": {
+   "size": 168013,
+   "blob_id": "43ef9c4bd6086c8d416a64f4d6c4b769e6c5554d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/GentechHoldingsInc_20190808_1-A_EX1A-6 MAT CTRCT_11776814_EX1A-6 MAT CTRCT_Distributor Agreement.pdf": {
+   "size": 156725,
+   "blob_id": "70f6070d88f32053125389ebdf348e8762eb7c2f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement.pdf": {
+   "size": 147750,
+   "blob_id": "015e2d26bf81022fccd6c4b91ecb076f28850be8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/InnerscopeHearingTechnologiesInc_20181109_8-K_EX-10.6_11419704_EX-10.6_Distributor Agreement.pdf": {
+   "size": 145957,
+   "blob_id": "754c4ece7db968a53e67ae05b48442fa66f80aad"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement.pdf": {
+   "size": 692850,
+   "blob_id": "bf75b5c6b8915c0ca83764f8f662077e9f7e4e4f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement.pdf": {
+   "size": 152713,
+   "blob_id": "e93e398c58f7fe2e9e20610fc24bddf8dfc58064"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1.pdf": {
+   "size": 292808,
+   "blob_id": "e70c6790de92a525d1dfe47966393e50c3814e15"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2.pdf": {
+   "size": 186046,
+   "blob_id": "f78dcc8739829049232e07c0bd5f13cc6064e83b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/ScansourceInc_20190822_10-K_EX-10.39_11793959_EX-10.39_Distributor Agreement.pdf": {
+   "size": 124647,
+   "blob_id": "55e0b48b0e067230b497490725cf011ece0ba7c1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement.pdf": {
+   "size": 198323,
+   "blob_id": "01929926dd911d6bebb1f73d29af7b9a1a589d6b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement.pdf": {
+   "size": 191632,
+   "blob_id": "96703955527892e17c239e47ac54f09ed37b3234"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement.pdf": {
+   "size": 240529,
+   "blob_id": "368edf03fac3df68f06d7b73986b2c897b2c95d6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Distributor/ZogenixInc_20190509_10-Q_EX-10.2_11663313_EX-10.2_Distributor Agreement.pdf": {
+   "size": 447391,
+   "blob_id": "bc7b0e9facf7ddea61ccdf4f7834d0802d8e7d2d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement.pdf": {
+   "size": 91341,
+   "blob_id": "159cc49a84dbe17a25fc8eed9bc9086914284915"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement.pdf": {
+   "size": 100024,
+   "blob_id": "523b3a00f4386211bc9e9e6c6926d43f404bcadd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement.pdf": {
+   "size": 123193,
+   "blob_id": "3170c74186fd0da43bf756d714a91e4b6e5f3d59"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf": {
+   "size": 317514,
+   "blob_id": "8192998fe8e28604e29076cb5d12f1d0ede585da"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement.pdf": {
+   "size": 160922,
+   "blob_id": "f0b876fb5d9bb7ccb1a2c31dd49a669587020cd0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement.pdf": {
+   "size": 138672,
+   "blob_id": "4f3df80ebe2d5914df79e33e0ec71a7d96366531"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement.pdf": {
+   "size": 159120,
+   "blob_id": "930815eaf7b29a1b04286105db2aaa873430067d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement.pdf": {
+   "size": 244901,
+   "blob_id": "bbb8b79b0985953253cb60cf27748935e2809ffa"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.pdf": {
+   "size": 221663,
+   "blob_id": "9e0a5e1ab7664498fc81809956985de6c9d1646f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement.pdf": {
+   "size": 116932,
+   "blob_id": "bee894fc67f36ea9bf830ba2c9ac26c604ab588b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/PharmagenInc_20120803_8-KA_EX-10.1_7693204_EX-10.1_Endorsement Agreement.pdf": {
+   "size": 76808,
+   "blob_id": "9a3019187e6dbfa51d500ebe4a7ead2bd624a132"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement.pdf": {
+   "size": 147677,
+   "blob_id": "f39ee658b20948e0074ae41eec34db8caa3a04e4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Endorsement/ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement.pdf": {
+   "size": 151711,
+   "blob_id": "f1e05c284b08bf02b3033e73653567ab713619f4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1.pdf": {
+   "size": 373486,
+   "blob_id": "b8bff19fedd70d8a67a3b44eb0d12437db57f64d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.pdf": {
+   "size": 123560,
+   "blob_id": "8133a80e190bfc32bed78816d03635194dc05526"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement.pdf": {
+   "size": 103990,
+   "blob_id": "9be6e6b908fd667b9d9ed5550dcf6caaadc6c9f8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement.pdf": {
+   "size": 152483,
+   "blob_id": "88d93bd51229a3e49708c1483f26cde377ab35f0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1.pdf": {
+   "size": 348836,
+   "blob_id": "e78e49f79de35d98f7b89becf158b41402f45261"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement2.pdf": {
+   "size": 116986,
+   "blob_id": "3acc48c9f167fb5de4b09e9120a799567feba86c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3.pdf": {
+   "size": 113398,
+   "blob_id": "03be8662632d46cb3346e43d77e25b5ca09a5d22"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Franchise/SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement4.pdf": {
+   "size": 116033,
+   "blob_id": "b54ded3851f8ccfb031185e314b1ff4b15bc3600"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Hosting/Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement.pdf": {
+   "size": 133030,
+   "blob_id": "186733e21fdc04f4c7b69db40b1b38438c9f4f6e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Hosting/PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement.pdf": {
+   "size": 278128,
+   "blob_id": "df3932124c78b362acc029350d0028af78ab78ed"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Hosting/QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement.pdf": {
+   "size": 430391,
+   "blob_id": "2028615b5f0f9ee35ce6772f03c8fbf2751ee5ef"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Hosting/VitalibisInc_20180316_8-K_EX-10.2_11100168_EX-10.2_Hosting Agreement.pdf": {
+   "size": 232210,
+   "blob_id": "0a550710e1432252b59047772b3d5ef250eb6c1c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/IP/ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement.pdf": {
+   "size": 616962,
+   "blob_id": "cf630cd5b26b056e56a93c78ab6d001676a35783"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/IP/CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement.pdf": {
+   "size": 193486,
+   "blob_id": "7a74f499c1a875fd7548202dcbc0175114635cf6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/IP/GarrettMotionInc_20181001_8-K_EX-2.4_11364532_EX-2.4_Intellectual Property Agreement.pdf": {
+   "size": 214178,
+   "blob_id": "762d63eeca22e6ff4fb472131ba02287595d4ef1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/IP/RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement.pdf": {
+   "size": 180502,
+   "blob_id": "b24a47b5ecee6e8ba4419df2ad19a100ff97d0a0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003-EX-10.13-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 47559,
+   "blob_id": "563f755b80f08115aa150cdcc94d52b0fa863f19"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 158310,
+   "blob_id": "d3f4af763e1e3a02f10f5bbe08cc37cbe36697fc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT.PDF": {
+   "size": 79581,
+   "blob_id": "b74862c1f35968da578c834363877bdc0dfd1502"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/IMPCOTECHNOLOGIESINC_04_15_2003-EX-10.65-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 187259,
+   "blob_id": "cadfd7ab5781a21573e513e66bff1497c0235def"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/KIROMICBIOPHARMA,INC_04_08_2020-EX-10.28-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 139882,
+   "blob_id": "46ac33f2af9cb02d181c4a3247f7b28e05478d8b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 145850,
+   "blob_id": "1f09b127d9a5a2848b7d23cd222167eec3476044"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 255544,
+   "blob_id": "c7fe4f99bc19527e85bd8096019d6c120783dc11"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT.PDF": {
+   "size": 106365,
+   "blob_id": "05d18d22177281b18a4fc8ac2a239dd01696c153"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 119848,
+   "blob_id": "70a1dea804cf9a13db6df9d413b5edb7353cb5f6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement.pdf": {
+   "size": 176502,
+   "blob_id": "4c92130c0aaa3b61290770aea3afb5ceecdc5e62"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement.pdf": {
+   "size": 152678,
+   "blob_id": "e6ac5f986613bd54424c034fd64814e95c36cf12"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement.pdf": {
+   "size": 227144,
+   "blob_id": "10a1141a1848d6b33baa5f66bdeb200958ebabab"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement.pdf": {
+   "size": 122551,
+   "blob_id": "505009507ef4c555a7d561732b8481860ff4e174"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.pdf": {
+   "size": 346013,
+   "blob_id": "02d26514dd6994cc44688efe2fc19f06e87ed5e8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement.pdf": {
+   "size": 54491,
+   "blob_id": "2c38717046913597a6144166457ae68fd493809e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement.pdf": {
+   "size": 159478,
+   "blob_id": "4b9d3b47894ab9201b1af86486f270ec969638d7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf": {
+   "size": 110262,
+   "blob_id": "2033f30476f9dacecf644e45cdddba312b35ba9e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement.pdf": {
+   "size": 203465,
+   "blob_id": "6bfed780206a3893e03dd0bbbac4be9f536ae05f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1.pdf": {
+   "size": 327959,
+   "blob_id": "5827d9286b5597a3d9e47ac5424f18082772e133"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2.pdf": {
+   "size": 158321,
+   "blob_id": "92363245939f81b1960a4dc82da8a638351c5219"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement3.pdf": {
+   "size": 116550,
+   "blob_id": "0e9c63ba5fa105ca8cf6bff95c723aedc65e2dec"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement4.pdf": {
+   "size": 160698,
+   "blob_id": "4b5b30f990850d5bf3ac5f28f9ccc264e9810b4e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement.pdf": {
+   "size": 139643,
+   "blob_id": "22e0c2f47a295a013df9bed4e3c0be77596266f2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement.pdf": {
+   "size": 218517,
+   "blob_id": "fd8db6e7b258921649b43d32eecbba79d7fe5bd5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/HertzGroupRealtyTrustInc_20190920_S-11A_EX-10.8_11816941_EX-10.8_Trademark License Agreement.pdf": {
+   "size": 156777,
+   "blob_id": "e5629f5da4f0bb2a62b9ed1139a810b6745ff58b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement.pdf": {
+   "size": 210577,
+   "blob_id": "ca9e61afdf6ab0eeb03259b18e13670f696115d0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement.pdf": {
+   "size": 266980,
+   "blob_id": "aa1a16865e020098c674c576ea45c07997572b91"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1.pdf": {
+   "size": 224717,
+   "blob_id": "00843fc966da8836e93d75d85bdf389e80102ea0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2.pdf": {
+   "size": 118202,
+   "blob_id": "9c73be20cb6cb205263df399151325bcea3fde91"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/MidwestEnergyEmissionsCorp_20080604_8-K_EX-10.2_3093976_EX-10.2_Content License Agreement.pdf": {
+   "size": 154308,
+   "blob_id": "5b94853e2e52b27f333914ddf153834c8fec682e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement.pdf": {
+   "size": 176972,
+   "blob_id": "c6093af212d45bb91b5d2e467c2a2a93eb8f8153"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement.pdf": {
+   "size": 142678,
+   "blob_id": "61a918a2ee407cf341cb06a82adf7083e9d65f00"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement.pdf": {
+   "size": 146156,
+   "blob_id": "aabd4f2f19ce8f393c3d0ef7e6dcf1d6f2de2920"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement.pdf": {
+   "size": 147152,
+   "blob_id": "a410ca203506d765ef4b94bd849a0b193b06ee7b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement.pdf": {
+   "size": 78083,
+   "blob_id": "49265d6fc0599c4aaaec62d4821cc1eee383c99e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement1.pdf": {
+   "size": 583647,
+   "blob_id": "bac563a9e59138f66c9dd091eaad800ee05dbf0e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2.pdf": {
+   "size": 49510,
+   "blob_id": "02c6ca79026b9c0f7d1d5b57a6f4d2199cb578bf"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/RemarkHoldingsInc_20081114_10-Q_EX-10.24_2895649_EX-10.24_Content License Agreement.pdf": {
+   "size": 288065,
+   "blob_id": "ad289913bad4025d13a49a853e8d7b2e453cc8dd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/VirtuosoSurgicalInc_20191227_1-A_EX1A-6 MAT CTRCT_11933379_EX1A-6 MAT CTRCT_License Agreement.pdf": {
+   "size": 197269,
+   "blob_id": "1b4b869bcfc323d7e50b0984aa6745cec6c8eab6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement.pdf": {
+   "size": 94762,
+   "blob_id": "0ac926b64d55312623501483991b160d2fd0afe8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/WebmdHealthCorp_20050908_S-1A_EX-10.7_1027007_EX-10.7_Content License Agreement.pdf": {
+   "size": 159902,
+   "blob_id": "af1bd406a123c89f547f85f9c144fc79051575f7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.pdf": {
+   "size": 74269,
+   "blob_id": "33ef3ab3dbed8bc7d694e5362287fc83f2f249f2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement.pdf": {
+   "size": 477104,
+   "blob_id": "be01971894bf12cea16ae2d29d975372605ccef9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1.pdf": {
+   "size": 824876,
+   "blob_id": "643c8dc906c0354ea008a77cb1449f646924e26b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2.pdf": {
+   "size": 193120,
+   "blob_id": "d26dd5ce1c18b47057a6e6008d3c3c5f6a964670"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement.pdf": {
+   "size": 366384,
+   "blob_id": "7b864003f9004fda985530838f490346f9f6e1f8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1.pdf": {
+   "size": 394482,
+   "blob_id": "397fc41554eb113bc010c48f72ea92269fddd76e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2.pdf": {
+   "size": 148526,
+   "blob_id": "988ee607e700ac2d3e2b7dd860100c88d061f27e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement3.pdf": {
+   "size": 124738,
+   "blob_id": "7bdb125b3e32abdbeab465621cb7ede8cd487947"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4.pdf": {
+   "size": 155527,
+   "blob_id": "5ae73630a48c59ca6cbf6dba9b7d7fd0bb53ae70"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Maintenance/HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement.pdf": {
+   "size": 133480,
+   "blob_id": "35a15b372f167a459879d2ba87cbf084aad204fc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement1.pdf": {
+   "size": 206384,
+   "blob_id": "742fe64d47b63e3020667a37d1881ce56f3246ed"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement2.pdf": {
+   "size": 116609,
+   "blob_id": "2ca9205b03002ee7943cf3f595bedd112b7096d0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3.pdf": {
+   "size": 126271,
+   "blob_id": "38fabfd6c036b0464ae0fa4bc3a88267142d86ae"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement4.pdf": {
+   "size": 116203,
+   "blob_id": "966c6a26d3507457528676a01ad84b4fe49cafb8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement.pdf": {
+   "size": 177402,
+   "blob_id": "5d1b3c9f13c8165ed04dff65498a52708d3a1220"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement.pdf": {
+   "size": 216322,
+   "blob_id": "99f198dd9540b9aab6e5b4856d6dcb09393adb7a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement.pdf": {
+   "size": 193616,
+   "blob_id": "5b5c5c92325c6ec74dc34981005ff8f7eaf9480d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement.pdf": {
+   "size": 484132,
+   "blob_id": "b517b8cbb6723536bc02baa875c80d1fb8079b7f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Marketing/AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement.pdf": {
+   "size": 215150,
+   "blob_id": "a32fd8d081422e6927b49138fc89ed7e767d9d36"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Marketing/CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement.pdf": {
+   "size": 211866,
+   "blob_id": "c3d43d441aa2969de3eb2641adcba90f2e909f1d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Marketing/EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement.pdf": {
+   "size": 140747,
+   "blob_id": "b39ce7cd7f3d14e33f7c8e08529448c11f0af104"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Marketing/TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement.pdf": {
+   "size": 197615,
+   "blob_id": "3e34a14d1075e4fce07bb20a0edd52b5572995f1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Marketing/VertexEnergyInc_20200113_8-K_EX-10.1_11943624_EX-10.1_Marketing Agreement.pdf": {
+   "size": 200914,
+   "blob_id": "ae47ad160592c9baa862739fd41493438e6d59c5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Marketing/XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement.pdf": {
+   "size": 216432,
+   "blob_id": "37927f6364faa1f96758fbf1032da9b62ba19bf0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Non_Compete_Non_Solicit/Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT.PDF": {
+   "size": 159637,
+   "blob_id": "f0468b00c0427a87e37b4271123d510f74e96066"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Non_Compete_Non_Solicit/VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT.PDF": {
+   "size": 121876,
+   "blob_id": "65eaee859a21cf74adab3fe8f8213b1a6f3a8b64"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Non_Compete_Non_Solicit/WESTERN COPPER - NON-COMPETITION AGREEMENT.PDF": {
+   "size": 3683550,
+   "blob_id": "cbe08838b47f63cb1dc00694bdd4a288c48f4614",
+   "lfs_sha256": "1202f2c9c7a75be824eda312cd8ab2248e85a76717b279815ba04c0fd70799f5",
+   "lfs_size": 3683550,
+   "xet_hash": "2641b2e1d4e767526352ec97a29891c4a1204aca7a2f9899052ba4fb7e45722e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Outsourcing/FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement.pdf": {
+   "size": 230276,
+   "blob_id": "ced7b0886c7711ab7a1575eae2164dcb9c14684c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Outsourcing/ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement.pdf": {
+   "size": 127411,
+   "blob_id": "8ceee1112872e8700db6e95f376d88e8eda7376d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Outsourcing/ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement.pdf": {
+   "size": 322773,
+   "blob_id": "a6e914b7190a06f555b835d1aeeabacbaa37209d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Outsourcing/PhotronicsInc_20171219_10-QA_EX-10.28_10982650_EX-10.28_Outsourcing Agreement.pdf": {
+   "size": 164768,
+   "blob_id": "b404446a962c48ba67e3f8392d7eed0789dc5cce"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Promotion/DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf": {
+   "size": 381686,
+   "blob_id": "2c15f9fbce0e87411f13de9d85314285783db591"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Promotion/ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement.pdf": {
+   "size": 387154,
+   "blob_id": "15df6b8a0adc54c912e351ba51902280970c2019"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Promotion/SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement.pdf": {
+   "size": 409969,
+   "blob_id": "e94116eea823cf57c81b3f139f5a3120e3dd8db8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Promotion/VnueInc_20150914_8-K_EX-10.1_9259571_EX-10.1_Promotion Agreement.pdf": {
+   "size": 120953,
+   "blob_id": "8ee2a11edd6fab6cc69b550dcf2a17e90b1a0011"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Reseller/BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement.pdf": {
+   "size": 156568,
+   "blob_id": "a0542d7e462abc1ca0a520a77803123601944421"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Reseller/EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement.pdf": {
+   "size": 237959,
+   "blob_id": "030d438e6c8078351f9f487c2994b1b503dbb66e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Reseller/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.pdf": {
+   "size": 219462,
+   "blob_id": "9e34cca68f10aee31bb407e18f6539a331a2926b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Reseller/IpassInc_20181203_8-K_EX-99.1_11445874_EX-99.1_Reseller Agreement.pdf": {
+   "size": 328013,
+   "blob_id": "c1d338d0b8c21b1cad979c55b0c9ff6da2577f2a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Reseller/SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement.pdf": {
+   "size": 112538,
+   "blob_id": "2a8bc3c8c267bc6cf8f75e0581963b237b99a8d8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Service/GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement.pdf": {
+   "size": 271405,
+   "blob_id": "1738312de40ffc5280476a62827dbb1c6b945e97"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Service/IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement.pdf": {
+   "size": 105016,
+   "blob_id": "4d0f0e77f4f1b3a1aa92ae0df192058240c04840"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Service/ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement.pdf": {
+   "size": 361141,
+   "blob_id": "91a4e4e1f1f0e7a33ca6e45606c491a16a566404"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Service/VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement.pdf": {
+   "size": 530998,
+   "blob_id": "4dd6fb13629040ac6b57676a33b07773e4addb57"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Sponsorship/AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement.pdf": {
+   "size": 193893,
+   "blob_id": "4ba9fffa3d0e2b4dd40d73b8a9fabec7a927563e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Sponsorship/ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.pdf": {
+   "size": 159195,
+   "blob_id": "5a92a51b97a9078062635150ec184474e2a3d6ed"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Sponsorship/EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement.pdf": {
+   "size": 162287,
+   "blob_id": "e231678eec4cc14f07f25790be59da921e243efd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Sponsorship/FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement.pdf": {
+   "size": 243094,
+   "blob_id": "837a33ddfa7e1c4ff55e14dec34f96b35d53876b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement.PDF": {
+   "size": 101201,
+   "blob_id": "c428b51b8311c673c556512951c44aea218b0138"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 207400,
+   "blob_id": "ae273123efa0186c0260c1b02012a8acbc8ca678"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 313926,
+   "blob_id": "8411719ee1762c6db42df200f8b546db39ea9cb3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun).PDF": {
+   "size": 127067,
+   "blob_id": "86ab63d932064e9a2a0faae58d04787e182fbf20"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement.PDF": {
+   "size": 85361,
+   "blob_id": "3a82ee46440b855b7ede88052e0086d4a45a84f7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Supply/AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement.pdf": {
+   "size": 178486,
+   "blob_id": "ed595a9d901b6e1f60c16bb5702d482e844ecfb2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Supply/LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement.pdf": {
+   "size": 114413,
+   "blob_id": "801ab0714b66d54b6b5aec88dd372a0693133fe2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Supply/ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement.pdf": {
+   "size": 233403,
+   "blob_id": "115292fb37dcd57471a2298d4e029398ce89670d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Supply/WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement.pdf": {
+   "size": 255911,
+   "blob_id": "067663c9ddd4bae0adc0315b2703b4222261b2de"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Transportation/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.pdf": {
+   "size": 233296,
+   "blob_id": "6c1c60e303a07b17ba4491ff43e7dd92c8e7ed69"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Transportation/RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement.pdf": {
+   "size": 309578,
+   "blob_id": "69981c91c228ce01f40622878074b91341fb6f5c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Transportation/TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement.pdf": {
+   "size": 113895,
+   "blob_id": "0cd6e9060c731521fd2707a60ff3a2e5f99c496e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_I/Transportation/ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.pdf": {
+   "size": 114963,
+   "blob_id": "059086de12f9448258c34c3dec7715327019fc51"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Agency Agreements/ATHENSBANCSHARESCORP_11_02_2009-EX-1.2-AGENCY AGREEMENT , 2009.PDF": {
+   "size": 179058,
+   "blob_id": "f37f773eb4f871d476a1ec940b77845a8732aca1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Agency Agreements/BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT.PDF": {
+   "size": 517264,
+   "blob_id": "34b0699c3c1ac21d58b92a07ec59c13f8db5406c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Agency Agreements/OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1.pdf": {
+   "size": 235483,
+   "blob_id": "45656db60efa08a55a021d56d7b2bb061dc53f21"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Agency Agreements/OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2.pdf": {
+   "size": 99703,
+   "blob_id": "6c08ed14a639e3560159cc55bb97d8f88da611aa"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/ALLISONTRANSMISSIONHOLDINGSINC_12_15_2014-EX-99.1-COOPERATION AGREEMENT.PDF": {
+   "size": 139128,
+   "blob_id": "dfdd341aa20a134534cf7c0f19095717e39f489d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT.PDF": {
+   "size": 443021,
+   "blob_id": "2c778c1eb3d897021a9e5642b437895d124936b7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/CHINARECYCLINGENERGYCORP_11_14_2013-EX-10.6-Cooperation Agreement.PDF": {
+   "size": 118417,
+   "blob_id": "4daf5d51b2dbcf2f44bd475ddbc259b9850e8ee0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business.PDF": {
+   "size": 189924,
+   "blob_id": "efccc6cd4cd93356490d858572aa0bdbb3128ced"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/INNOVIVA,INC_08_07_2014-EX-10.1-COLLABORATION AGREEMENT.PDF": {
+   "size": 320156,
+   "blob_id": "3b822cad08c1a649a201fa8525860ad9d96283ce"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.PDF": {
+   "size": 266151,
+   "blob_id": "e61967bdb3439d4d1654d659dd05453a3e8669ca"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement.PDF": {
+   "size": 230841,
+   "blob_id": "946da158d85047cfd5bdd776000e5250aaab6b7b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT.PDF": {
+   "size": 103771,
+   "blob_id": "e6f65d2ce9c485632d495df8f3b9b553e77e02f2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3).PDF": {
+   "size": 379187,
+   "blob_id": "5f4705c5a34e40ec9bb4067ce712c9467bc39554"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1).PDF": {
+   "size": 98410,
+   "blob_id": "2eea4b6961d4e0f52ebc548be1567eb7a30d2d16"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT.PDF": {
+   "size": 98410,
+   "blob_id": "2eea4b6961d4e0f52ebc548be1567eb7a30d2d16"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/CORALGOLDRESOURCES,LTD_05_28_2020-EX-4.1-CONSULTING AGREEMENT.PDF": {
+   "size": 150055,
+   "blob_id": "0d0c6d50343801894e3273c670dc901857ac215c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT.PDF": {
+   "size": 118343,
+   "blob_id": "0551b311ad070d4610ad419a08c79ea0ef72f376"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC..PDF": {
+   "size": 158969,
+   "blob_id": "1fd86fb96894b17fc743e217879f9733b55eae2d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.PDF": {
+   "size": 112314,
+   "blob_id": "a3c232214a1e3eedbe19b0c2a85a231213262b03"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT.PDF": {
+   "size": 137253,
+   "blob_id": "10922e673b35f88ed78e4fda1a30192e6d7a9115"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT.PDF": {
+   "size": 132840,
+   "blob_id": "90bd82cf149494e5cc9cb7898ddf92fc6f3f9a73"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/PANDIONTHERAPEUTICSHOLDCOLLC_05_22_2020-EX-10.17-CONSULTING AGREEMENT.PDF": {
+   "size": 109734,
+   "blob_id": "533c48b6b20b53c92afb6518eaa971d7ac98dce5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT.PDF": {
+   "size": 136955,
+   "blob_id": "aaf7bd60de099f4ebff916c2f1e0bc64a112c406"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT.PDF": {
+   "size": 94914,
+   "blob_id": "c6a8c976280ee390a0fc1b59cb12f79d5d1b1fde"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Development/BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT (1).pdf": {
+   "size": 112177,
+   "blob_id": "c2332093ee6c17df12ba1abe4bfe514d8fb70f4e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Development/BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT - First Amendment.pdf": {
+   "size": 59877,
+   "blob_id": "3946c13d5ef9736d1dbeb14d031b2939f1bc5f8b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Distributor/NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT.pdf": {
+   "size": 39918,
+   "blob_id": "c5e54137333c62643c755ad1b7f518792fb636e1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Distributor/NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-.pdf": {
+   "size": 43187,
+   "blob_id": "778392f07d42f0eb8199ec784a1b0d3ef6638e03"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Distributor/NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT.pdf": {
+   "size": 72159,
+   "blob_id": "c307540f80faca65a0dd3034016705f3ea3bcff2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Endorsement/WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement.pdf": {
+   "size": 42912,
+   "blob_id": "b792646a4fa6b7330b07f48a0c7a0d8c0f74d1e7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Endorsement/WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 67026,
+   "blob_id": "3617d6c74ba0f494318591b027ee129e1d79dd40"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Franchise/BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT.PDF": {
+   "size": 171289,
+   "blob_id": "a45e32e7dec2ea5e1e02d64fe9f0c087f4d26487"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Franchise/MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.PDF": {
+   "size": 240569,
+   "blob_id": "b2c44ebbf5502bbaee1743051f11ad0325633d16"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement.PDF": {
+   "size": 79883,
+   "blob_id": "eb9b95ec6377e464c2baaacad4f3b9507ad54914"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT.PDF": {
+   "size": 53292,
+   "blob_id": "91f14cfa90ca19f20cb2deb48922e422443b0f74"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT.PDF": {
+   "size": 61628,
+   "blob_id": "14e34bf599267236796e46b0ba7b656ea92d6fd4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1).pdf": {
+   "size": 164793,
+   "blob_id": "6d4581cfdcf54e8732692b6ac0ac3e42fab72e90"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT - Escrow Agreement.pdf": {
+   "size": 71125,
+   "blob_id": "686499f32eb3c153ba500e4121a24fb3f1d5ca46"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT.PDF": {
+   "size": 157149,
+   "blob_id": "c3f2b1a01d564cb21af12c14966f09fa38870d48"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT.PDF": {
+   "size": 54877,
+   "blob_id": "27b5037491a893c810740e063278ce8170f9ee40"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/IP/BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..PDF": {
+   "size": 222703,
+   "blob_id": "7dc446c4f1087c21de4cc2de1ab6cbe124c2eaab"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/IP/INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 171983,
+   "blob_id": "d4b1607301b96b425a4af165a187bfa997e4fb9e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/IP/KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 48689,
+   "blob_id": "9729daed6a59a174a78eedcac0ba2c31f4bd82a9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/IP/PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 102705,
+   "blob_id": "6754feb2fe3b025913a0a0cd873e4bd2b72280f8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Maintenance/IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT.PDF": {
+   "size": 59648,
+   "blob_id": "79d37ab90fc13a728ea4876d989a6384dac7366f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Maintenance/NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT.PDF": {
+   "size": 41044,
+   "blob_id": "1d9573ec7ec50fa9fe9909134179243d19b64d14"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Maintenance/WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.PDF": {
+   "size": 71425,
+   "blob_id": "8b6516a6a927c758b33aeebd67453e39487c833b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Maintenance/XACCT Technologies, Inc.SUPPORT AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 49119,
+   "blob_id": "2bf5f138f125c4cb829e0c83eb03b33e7553655c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Outsourcing/ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT.PDF": {
+   "size": 122686,
+   "blob_id": "421c4c2810bbeed029ca44d2c822f9ca135c2dc4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Outsourcing/BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT.PDF": {
+   "size": 142954,
+   "blob_id": "bf046e467196dfcd05457859011fc7ca6c72583f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Outsourcing/CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT.PDF": {
+   "size": 165559,
+   "blob_id": "202f449a20c3ca133f1aeb841fd64efb53ba3033"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Outsourcing/SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT.PDF": {
+   "size": 49340,
+   "blob_id": "f69d512d8c23f91b0249c00ac647820298eb1094"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Outsourcing/TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT.PDF": {
+   "size": 131533,
+   "blob_id": "ccb6bbe2d8ccc85f51ecec2a411637c60c84ef7d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC..PDF": {
+   "size": 60338,
+   "blob_id": "0977df8bc8de9e13ae29e9de87fe0f8b931ea98f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/GOCALLINC_03_30_2000-EX-10.7-Promotion Agreement.PDF": {
+   "size": 56171,
+   "blob_id": "eb2fbb1efd9685c0a637b4164c4c6fae30b83f0c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT.PDF": {
+   "size": 801907,
+   "blob_id": "83b1108af6a53f84895108a43f0e9be9db2535cf"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT.PDF": {
+   "size": 141017,
+   "blob_id": "0ada901d26af4063ab6931c3b8428fc7090155a3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT.PDF": {
+   "size": 56702,
+   "blob_id": "dd6de11f8a0a0a45ff5522222cecc3b25d0f6e6a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT.PDF": {
+   "size": 2881262,
+   "blob_id": "ff8b72d6252ef041e2d9aab0f507e95c7c474848",
+   "lfs_sha256": "cb6fc82aad968eb4fa09205a2401fb2c50aa3af76135c6bf6f1cae8dcf3837b3",
+   "lfs_size": 2881262,
+   "xet_hash": "46da94e6bbc117511ad4fd6e78ce94451aaa9fbca22e94ddc313cfee1de4d935"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement.PDF": {
+   "size": 195523,
+   "blob_id": "59740f9a20241753baa329764555564a4c6912d3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT.PDF": {
+   "size": 132047,
+   "blob_id": "f0bafaa15feb19ba067105b0257fe775d1caef4a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.PDF": {
+   "size": 72191,
+   "blob_id": "6f7f6a9927221e9746195faf6b6263ec4e2308b8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT.PDF": {
+   "size": 66579,
+   "blob_id": "2c327f24c282d46125343cd946c2b4f5ff475a4c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT.PDF": {
+   "size": 128834,
+   "blob_id": "3b8d58e6f7a3d9db5aba8bad914eaf43d94b9bf3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT.PDF": {
+   "size": 226528,
+   "blob_id": "26bfd0377614092cdac66d373a42da8fcde0694c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT.PDF": {
+   "size": 129822,
+   "blob_id": "cddc319b7be625c5c91c46622d2b9524ff803400"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT.pdf": {
+   "size": 86918,
+   "blob_id": "cc0beab6743aa831c81de53c017c58342fa115f3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_AMENDMENT.pdf": {
+   "size": 52963,
+   "blob_id": "4c680ccdcb69d43a82d85846a04fc62cd4bcb451"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF.pdf": {
+   "size": 104431,
+   "blob_id": "d3f2cb1b142f138124cdba309f5b58f58b82d73b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT.pdf": {
+   "size": 53867,
+   "blob_id": "d29b9c45f4a21a87ae426b55b19f01c6d5266a2a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1.pdf": {
+   "size": 131968,
+   "blob_id": "b89b602557a2f25824a39c7087f861369460bc29"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2.pdf": {
+   "size": 117795,
+   "blob_id": "74477df7e2bdb1acbe21443eadfe7e47aec51d6a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement.PDF": {
+   "size": 140385,
+   "blob_id": "1ba70460c8426b704cc36d17245ed271846849a1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Sponsorship/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.PDF": {
+   "size": 44728,
+   "blob_id": "2707ca3c2f0aa255b4b2f2f7478d8138247e6560"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Sponsorship/GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 44454,
+   "blob_id": "430491bdb2b7e94c2904ee4166a34b2be1f9b3dc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Sponsorship/HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT.PDF": {
+   "size": 65187,
+   "blob_id": "b5305ffbd5a94052ca0d7f58f12558ed8b05b481"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Sponsorship/STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 74686,
+   "blob_id": "2caf2a5498c313c4dbecd7d866323a80d04e82df"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Sponsorship/VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 322768,
+   "blob_id": "5e4abf835fca29f959fe233de330a00d5d14c5a7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Sponsorship/XYBERNAUTCORP_07_12_2002-EX-4-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 76061,
+   "blob_id": "c26d7a5e4e68ae38f419bd6317398e09a05aca2b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement.PDF": {
+   "size": 317952,
+   "blob_id": "b8cb675b3524ed7dd42d0fa83bbe261410288073"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT.PDF": {
+   "size": 131722,
+   "blob_id": "ca29d9bdfab6f6e929dd1cfacbf6d0eb8ceca47f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT.PDF": {
+   "size": 114695,
+   "blob_id": "a49a0b6cda54308f95648e60e46bfbc316cbd4c2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT.PDF": {
+   "size": 185485,
+   "blob_id": "32a5324120bc74548c617f9175b06acede39c208"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT.PDF": {
+   "size": 189698,
+   "blob_id": "71f1c07d6a252423f60f0ea87d5cac666db113df"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT.PDF": {
+   "size": 203145,
+   "blob_id": "ae25f2f476a469c52dd7c8c4f181183017fa8ca2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT.PDF": {
+   "size": 59006,
+   "blob_id": "3ed7a1f2bd0cf59424cb19724c590d6734560ff7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT.PDF": {
+   "size": 62970,
+   "blob_id": "903d1b882156266a49fe37b1f010cf181e55482f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.PDF": {
+   "size": 80095,
+   "blob_id": "0543634549d279150989a2110c85e360f991f3d8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT.PDF": {
+   "size": 890433,
+   "blob_id": "0e6dc0f8ca409ba8ca99019d22198339dc8f9d5a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/KENTUCKYUTILITIESCO_03_25_2003-EX-10.65-TRANSPORTATION AGREEMENT.PDF": {
+   "size": 110216,
+   "blob_id": "2abb99fb2d8b44286e81ff1c62a778287da8fd14"
+  },
+  "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT.PDF": {
+   "size": 1452180,
+   "blob_id": "a23308c5476362c4fce8b8b56a221bf69a25f79e",
+   "lfs_sha256": "7fa6d1466b4c82afb06e35b204a2825ccc4010129f77fa11682409137b89976a",
+   "lfs_size": 1452180,
+   "xet_hash": "430204717a451386bb6e373b33b853f50acee79b9f7e8984e2d0199a0b60a52a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Affiliate Agreement/GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT.PDF": {
+   "size": 61212,
+   "blob_id": "ad0a3421b89e58c6db6f3c279f5594baab2783b7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT.PDF": {
+   "size": 132641,
+   "blob_id": "e97cc1ba95cbb896ab3db1a0f8a9ec396c165775"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT.PDF": {
+   "size": 142465,
+   "blob_id": "e64809e01c2b6dc0bb70cc21a21469f19f1c8577"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/ALCOSTORESINC_12_14_2005-EX-10.26-AGENCY AGREEMENT.PDF": {
+   "size": 97674,
+   "blob_id": "3f1e065ecc93741b6c070393c15d91d53e376738"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT.PDF": {
+   "size": 243673,
+   "blob_id": "2159372723dbaad82405a3b5b543a37561ee4e48"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT.PDF": {
+   "size": 58829,
+   "blob_id": "30ab7bcb96101a7366094688837f3fba36e73af7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.PDF": {
+   "size": 150277,
+   "blob_id": "1ee08c1d9c8c504d2567859a91c762a07f049ced"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT.PDF": {
+   "size": 73388,
+   "blob_id": "19a72202545b7dfbde75c2593e6c2a482cc4c79e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT.PDF": {
+   "size": 168981,
+   "blob_id": "1a5330772fcbe5dc0c8d4f72babfab6ed5910c5a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BLUEROCKRESIDENTIALGROWTHREIT,INC_06_01_2016-EX-1.1-AGENCY AGREEMENT.PDF": {
+   "size": 256555,
+   "blob_id": "1bcd05b3422faa3ea5eb1bdf2877be09d984f4e5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT.PDF": {
+   "size": 159296,
+   "blob_id": "c5fdf2227c8f6b53fb4c2ebfc5c625834153dfa1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT.PDF": {
+   "size": 201326,
+   "blob_id": "f10b67cda81dd81c42ab64d27e60d372a0f925ae"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT.PDF": {
+   "size": 179669,
+   "blob_id": "078065700f9c3029a801cdd6226dcf4a05ffec1d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement.PDF": {
+   "size": 1557129,
+   "blob_id": "f82f00d83baf5dc5c34cf5bd354f650633307967",
+   "lfs_sha256": "47aecdabb5438fa71f2c223d4f9bb7cd00133f96b0eda52c69ed9e621dfa9b9d",
+   "lfs_size": 1557129,
+   "xet_hash": "512719915ea83b0d40cba584cadccdfbd531980d8018019313a8129a13f882cc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/CHEETAHMOBILEINC_04_22_2014-EX-10.43-Cooperation Agreement.PDF": {
+   "size": 203242,
+   "blob_id": "b9d63d49cd5c5cf2cf1ae6a5102260535c004f8f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT.PDF": {
+   "size": 183516,
+   "blob_id": "5f52370d3348fd54df2139ff6600bfa345d66cb9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/FIBROGENINC_10_01_2014-EX-10.11-COLLABORATION AGREEMENT.PDF": {
+   "size": 298633,
+   "blob_id": "2359f524f79ab60c563aa04f22deb118c4afafb1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement.PDF": {
+   "size": 1064706,
+   "blob_id": "9a3ef4ed11de0363ab1c331bc95f106f68b7c7eb",
+   "lfs_sha256": "151508bf0fb9688ce32eb0449769d5179784472191c234ae16d8b94748c492b6",
+   "lfs_size": 1064706,
+   "xet_hash": "6b92ba15557f1f4c0de8e947b237660cefac0ff178e8b050aba15e2261ddb67f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/HC2HOLDINGS,INC_05_14_2020-EX-10.1-COOPERATION AGREEMENT.PDF": {
+   "size": 189431,
+   "blob_id": "989819511d5bff095862597adf89f477217e2d3b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT.PDF": {
+   "size": 141479,
+   "blob_id": "2b2ce576da70e80b83bbbdb7156f62a2513087aa"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT.PDF": {
+   "size": 102039,
+   "blob_id": "ad991d7ed02bfc0a16ab089eb6c6775333a16339"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/MEETGROUP,INC_06_29_2017-EX-10.1-COOPERATION AGREEMENT.PDF": {
+   "size": 179568,
+   "blob_id": "1d0b86b846c430dd5997f6a88e89d776a7554bdb"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT.PDF": {
+   "size": 154551,
+   "blob_id": "acae6503dc7a2c8c8d8440b59aedf946b4e47dc5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/SPIENERGYCO,LTD_07_10_2014-EX-10-Cooperation Agreement of 50MWp Photovoltaic Grid-connected Power Generation Project in Yangqiao of~1.PDF": {
+   "size": 46489,
+   "blob_id": "6ff5ae0a06a84ab124b35716cc2f40ba13fa1cc4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT.PDF": {
+   "size": 144987,
+   "blob_id": "0e91574166702606bed16998f264964fce1a4d39"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT.PDF": {
+   "size": 137834,
+   "blob_id": "16bfd04e1f7b834569cc5ff2e8ebe53f65b760f6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Collaboration/URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT.PDF": {
+   "size": 104595,
+   "blob_id": "5c5cec626a790df211d8bad8dec76a6b3fe935d1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Development/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT.PDF": {
+   "size": 553266,
+   "blob_id": "dea8d0bcb692fbd894972b4fbc46a4e74cf9770f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Development/Microgenics Corporation - Collaborative Development and Commercialization Agreement.PDF": {
+   "size": 496023,
+   "blob_id": "0da7d4cb4bc3c9e5652c8c2faa7b52066cda9d86"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Development/TRUENORTHENERGYCORP_02_08_2007-EX-10.1-DEVELOPMENT AGREEMENT.PDF": {
+   "size": 177548,
+   "blob_id": "7c1ca96a4295cc3b6f9b76d0d3d15e2b9f032019"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Development/WARNERCHILCOTTPLC_12_31_2003-EX-4.36-DEVELOPMENT AGREEMENT.PDF": {
+   "size": 63898,
+   "blob_id": "2602704dd12b89cb421e12bdf671c1ea4c0265d0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 255395,
+   "blob_id": "bc578a1821d52e748d5ccc0238b9a5a9eefbd6ac"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement.PDF": {
+   "size": 100474,
+   "blob_id": "9da086c54b062228823664c2e590a0e9ae928aaf"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 95275,
+   "blob_id": "e460f82e7f88a500b5e07c9675ec229106ac9121"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 163285,
+   "blob_id": "904f5d8852fd313afe242ed5608dbe83037e5aee"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 117438,
+   "blob_id": "11d6b051bab235a6dfb9c76ea24193954f4e0d1f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 88145,
+   "blob_id": "f6c68a1fceb2533fd377a9dad87b47b0470d049b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 74135,
+   "blob_id": "1895586aa8376cae6341706d3d2bd53f555317b7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 49943,
+   "blob_id": "9086f27f2e58fc295b2cccc4cc1f412ba509baf1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 77466,
+   "blob_id": "e9264067ebe0761d10d4c6a8d56de08e58cb54f3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 37875,
+   "blob_id": "1242c2f9376d7c9f248132f6eaff7e69c8af3269"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 146968,
+   "blob_id": "be40584607c29093f0f2bb088a3d36834a57a8bd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/NEOMEDIATECHNOLOGIESINC_12_15_2005-EX-16.1-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 70232,
+   "blob_id": "ee572c002ea9035f1d9182d04e84b339769b41f8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment.pdf": {
+   "size": 54976,
+   "blob_id": "7aad506c1889373588cb112dadf51cedb67c39ec"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New.pdf": {
+   "size": 86024,
+   "blob_id": "e529ac938e8a4cc26281a080b99a80fae4923873"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 48040,
+   "blob_id": "e075b3472aebc2a1d5192c0bc147667ba0724a81"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Distributor/VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT.PDF": {
+   "size": 83778,
+   "blob_id": "31d921011ca3e53345f6cbc12a223a02629e784f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 125139,
+   "blob_id": "92f57ad2e9141442dd59d00f75abd2b7fb186324"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 71470,
+   "blob_id": "f6df453dfe4a7d0d1e3f794b4dddb9d29a79c0f8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 49503,
+   "blob_id": "1a054659a09d67723a48fcbcfc666911e968163f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 48886,
+   "blob_id": "1384005bf8329387dc16a0b76a0857aec01a04ad"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 59693,
+   "blob_id": "2348eba3acfcf71e2a2806beef5120aaee038d4b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 51840,
+   "blob_id": "0c3a9756f296363b18769fa06cd79e59e7d503ca"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 46856,
+   "blob_id": "4dc5a905062ab6d273fec426f9ea4ff770217b15"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/TEARDROPGOLFCO_10_23_1996-EX-10.12-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 61998,
+   "blob_id": "e5931afaf8ee50eca261e647a9d334b4fbb0a37f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT.PDF": {
+   "size": 64134,
+   "blob_id": "ad6e19aa91484ab31786535963de553c0b4481c5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Franchise/AIRTECHINTERNATIONALGROUPINC_05_08_2000-EX-10.4-FRANCHISE AGREEMENT.PDF": {
+   "size": 106449,
+   "blob_id": "c54a3afefc840a5d9ab93b1e9d5662b2b7fc7741"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Franchise/GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement.PDF": {
+   "size": 654719,
+   "blob_id": "86cb9a2ebee09abbcd59cec7e85a69d7533773a4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Franchise/HOSPITALITYINVESTORSTRUST,INC_04_07_2014-EX-10.26-FRANCHISE AGREEMENT.PDF": {
+   "size": 302234,
+   "blob_id": "e332b8b794dc73ca747ee6fc5ac9bb911395d358"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Franchise/INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT.PDF": {
+   "size": 144849,
+   "blob_id": "2236af483c0ad7389153e8e06a788ae397c84c95"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Franchise/JOINTCORP_09_19_2014-EX-10.15-FRANCHISE AGREEMENT.PDF": {
+   "size": 395438,
+   "blob_id": "4f2ea9b3d50ab8bb46a806274d5ab101358c8175"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT.PDF": {
+   "size": 56129,
+   "blob_id": "534d90ad2efb40d0287cc8f346e2041f96b1a613"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT.PDF": {
+   "size": 89129,
+   "blob_id": "366066e97daaf02e61005fe7856ad8085a89e823"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement.PDF": {
+   "size": 72666,
+   "blob_id": "36b823fc7db4770fd42f8df235050f2e87534fc4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT.PDF": {
+   "size": 67334,
+   "blob_id": "f7fc62555c1098f7b303a7917b0ff5b001977f01"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT.PDF": {
+   "size": 48233,
+   "blob_id": "95ca9c865f6d6dd3d84464254ea43d3d5ec6884e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT.PDF": {
+   "size": 162550,
+   "blob_id": "683067a23a5b27cfc7f5edf2bdf5258c31f8b801"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT.PDF": {
+   "size": 92765,
+   "blob_id": "293ec5690c34cc862bb707f33e7599a5bbb925f4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT.PDF": {
+   "size": 35356,
+   "blob_id": "25c4e49cfe806f53172983ddd0f9230255ba6afc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Hosting/INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT.PDF": {
+   "size": 102110,
+   "blob_id": "1325775b4bd79ca162e14fa7a418f8c7f01be007"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/ARMSTRONGFLOORING,INC_01_07_2019-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 613370,
+   "blob_id": "6e46a1ffd377f1c4b526535abb473751b866fbe2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 156757,
+   "blob_id": "5a25e6ee54d5576db11e2bb4578a5c8d0d172ee6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC..PDF": {
+   "size": 124516,
+   "blob_id": "38dba0a6d53e53b42e57aec86b89f55c3bc2f2bc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 128029,
+   "blob_id": "25d20d1febea1aead1d8e3386c1561e947ac4b66"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 152880,
+   "blob_id": "92dec55c2564931072aeb45846a23e27ee43ad42"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/MSCIINC_02_28_2008-EX-10.10-.PDF": {
+   "size": 115820,
+   "blob_id": "764cddc3ffd415a4cc282c1fa9320a72f73caa1f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1.PDF": {
+   "size": 178707,
+   "blob_id": "3a086db93aa49ab14d2946419a29cfec11ee6077"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/VERSOTECHNOLOGIESINC_12_28_2007-EX-99.3-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 104174,
+   "blob_id": "c00755d411d2b0fe1fafc6b06959f2c0bbee0c92"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/IP/ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT.PDF": {
+   "size": 246494,
+   "blob_id": "81f9a9aabc607a9ebad566b748de25d28d01da5c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT.PDF": {
+   "size": 93991,
+   "blob_id": "3c3cab3fbb5bb482ea3748156e98ee04652c5c8c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT.PDF": {
+   "size": 76268,
+   "blob_id": "84f2f188bab5920902f30e2423077064688c1176"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 146982,
+   "blob_id": "f2e95befe21b00165b802c868835a287e18907b2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/MACY_S,INC_05_11_2020-EX-99.4-JOINT FILING AGREEMENT.PDF": {
+   "size": 75437,
+   "blob_id": "7b48a607db86d7a6dc122a6e4b33f7f60084f517"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT.PDF": {
+   "size": 77234,
+   "blob_id": "3fff1149be968a7b879531829fbed4b41fdf62f9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.PDF": {
+   "size": 90600,
+   "blob_id": "590df0c9e93dc5a798ee34033be122d75fe17d64"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT.PDF": {
+   "size": 69866,
+   "blob_id": "5456bec866d76ea6d85c0cf126729b7cb6193360"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/ONEMAINHOLDINGS,INC_02_20_2020-EX-99.D-JOINT FILING AGREEMENT.PDF": {
+   "size": 80622,
+   "blob_id": "4f092ba7144a335e4317e19fe3fbadf5ccff04c5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/PRECIGEN,INC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT.PDF": {
+   "size": 75266,
+   "blob_id": "6f3885895d38dc2cba5ba66e925051e8e2ec6b0c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT.PDF": {
+   "size": 85141,
+   "blob_id": "eb4623b3458de3cd25fb49a99b7adaec0123f7aa"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT.PDF": {
+   "size": 67258,
+   "blob_id": "6ffdd1b509922bcb104b1fb64ee9bba3831e2b3e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/SPRINGBANKPHARMACEUTICALS,INC_04_08_2020-EX-99.A-JOINT FILING AGREEMENT.PDF": {
+   "size": 51461,
+   "blob_id": "5218b23f4050ca653b3529e271a25b1a10492e2a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/TALLGRASSENERGY,LP_02_20_2020-EX-99.26-JOINT FILING AGREEMENT.PDF": {
+   "size": 83390,
+   "blob_id": "5de93690a3fd2a45a1de642f71a5f51c430e8f4e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT.PDF": {
+   "size": 73462,
+   "blob_id": "c27d23ed198b7fd07d9d79d7a70fa848e1234229"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 90283,
+   "blob_id": "c2786bf2a75e1f8109b130160587a45a270100d3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/PRIMEENERGYRESOURCESCORP_04_02_2007-EX-10.28-COMPLETION AND LIQUIDITY MAINTENANCE AGREEMENT.PDF": {
+   "size": 995799,
+   "blob_id": "48bca6c762f8b56e25c4e6a1d67bb0c7262f57e1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SANDRIDGEENERGYINC_08_06_2009-EX-10.6-OPERATIONS AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 194516,
+   "blob_id": "17db78c6b39badcff52e13752a9a63806f145d91"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT.PDF": {
+   "size": 29212,
+   "blob_id": "cdb6fa92922dd52f1cc1a0c1a62ee5d5e2faea93"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT.PDF": {
+   "size": 53865,
+   "blob_id": "5e96a91cdeb94462d8817f7b582ca18c9254fca0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SFGFINANCIALCORP_05_12_2009-EX-10.1-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 110259,
+   "blob_id": "e577cb9dffac9df9046542a29f04f5d4ecc44f56"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules.PDF": {
+   "size": 67003,
+   "blob_id": "5ffff5bf0ae004e0c97db1f48a8a753b14d3bf86"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT.PDF": {
+   "size": 155629,
+   "blob_id": "b93e89ba9afa95f3487a0ab7b8074a783ffe82c6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 62699,
+   "blob_id": "4d4981c97350af60bd0c45fb45b5c0c967c9ca44"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 140519,
+   "blob_id": "a5f3c58078beb79f0ec705daa62cc0af4b879917"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/STARTECGLOBALCOMMUNICATIONSCORP_11_16_1998-EX-10.30-CONSTRUCTION AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 145394,
+   "blob_id": "418bb89bdca4cb89ab4e78188a27284c1f61fbe9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 133503,
+   "blob_id": "f386d1b715cac0525735fc72c7b79b5ffd8723ae"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SUNTRONCORP_05_17_2006-EX-10.22-MAINTENANCE AGREEMENT.PDF": {
+   "size": 65732,
+   "blob_id": "9e67276b78d6b0ab849c5b667a11a76646b518cd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 249419,
+   "blob_id": "0e4aac0ef2b53f45605ed3b1fe304fc0863b19bb"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 439391,
+   "blob_id": "baff4f3a638040648734ea767b497f101cd70812"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT.PDF": {
+   "size": 53869,
+   "blob_id": "9530b4b25ef700582c609678ba8ba6ff35948de8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/UAGHINC_04_14_2004-EX-10.18-MAINTENANCE AGREEMENT.PDF": {
+   "size": 105517,
+   "blob_id": "d08b2e595dbead58849b5a1785aca7fdcd95bd89"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT.PDF": {
+   "size": 100726,
+   "blob_id": "3c566009a3852fbab59f31bcc089825d59973239"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 514171,
+   "blob_id": "8e062e16e2e5830550e795feee219c3c5c059ca0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT.PDF": {
+   "size": 99997,
+   "blob_id": "92aa162acd51f240c0d653e294ec011b1c41f2a1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Maintenance/ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT.PDF": {
+   "size": 49112,
+   "blob_id": "5e5a8792c5b21b2ea3cc475d8c0232fb27c264ba"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/ADMA BioManufacturing, LLC -  Amendment #3 to Manufacturing Agreement .PDF": {
+   "size": 152371,
+   "blob_id": "ec300694c19cc84e98d08316915755618f982c7c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Antares Pharma, Inc. - Manufacturing Agreement.PDF": {
+   "size": 289942,
+   "blob_id": "d7f18ff493efdd311a1d1901afba8ecdc62aa14a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Apollo Endosurgery - Manufacturing and Supply Agreement.PDF": {
+   "size": 200280,
+   "blob_id": "7a02a5fa5a5a6a200febdc78b70e819e4d13c88b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT.PDF": {
+   "size": 175109,
+   "blob_id": "2c2c20d9eff947aafa7106d7eaa588587778b477"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT.PDF": {
+   "size": 161443,
+   "blob_id": "313633a5f65bed1c692b5ca65682158d2b455c4e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement .PDF": {
+   "size": 286262,
+   "blob_id": "fff8a4e3d3a61f9d9d843c3468c083a0a2beaa6e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement.PDF": {
+   "size": 191255,
+   "blob_id": "d269bbe978e010500c179552d0d409cc72fd71bd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Sonos, Inc. - Manufacturing Agreement .PDF": {
+   "size": 289650,
+   "blob_id": "7cb83fdd31cc2f06e9562671c1a7f65b3ca8118f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/VAPOTHERM, INC. - Manufacturing and Supply Agreement.PDF": {
+   "size": 201921,
+   "blob_id": "394f885fb1faa9004c55bb243cc9368797600487"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/GWG HOLDINGS, INC. - ORDERLY MARKETING AGREEMENT.PDF": {
+   "size": 163319,
+   "blob_id": "971df4030b5dcb3254e6b7af94adc76f3bc7b88c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/LECLANCHE\u0301 S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT.PDF": {
+   "size": 1063465,
+   "blob_id": "440c5a38a2b2ef0b66e93cb08f578dedae57c25f",
+   "lfs_sha256": "85cf41e9dffa50d7ec46f7d65c5035b47513f4a0ce912e2418c33597b8727879",
+   "lfs_size": 1063465,
+   "xet_hash": "6d41fec9e1e47cdcd7553b5141d62aeb1878f6815f05bd9dbff74e329a1861ae"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/Loop Industries, Inc. - Marketing Agreement.PDF": {
+   "size": 165415,
+   "blob_id": "999c6a3e4bda7960c2117b0c9bcaf3d724fc8b36"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/MetLife, Inc. - Remarketing Agreement.PDF": {
+   "size": 256193,
+   "blob_id": "eb7c206b4b8f56137962facbc768e2333db7fd35"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT .PDF": {
+   "size": 1403548,
+   "blob_id": "8617312e0d6e5b79dd86203f1af4bf856aaaff78",
+   "lfs_sha256": "2af60ae065622f01baacd83adef2324d873a4b3a264038d4e3f5d1cd97c81307",
+   "lfs_size": 1403548,
+   "xet_hash": "9ee4efdde6732de45d54a4b721d6f347b79c0731684b2aa9e64d9e5d150fab94"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/NUVEEN - REMARKETING AGREEMENT.PDF": {
+   "size": 231649,
+   "blob_id": "fb9c03fee826a03b92021f14e8d6b430e4df3403"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT .PDF": {
+   "size": 335267,
+   "blob_id": "b36d5bb48f7339ba51a877cc1db77727dc281ae1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement .PDF": {
+   "size": 890151,
+   "blob_id": "ada09ab6abc0f09b1f67ce40815142cfad196465"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT.PDF": {
+   "size": 156000,
+   "blob_id": "b2cdb7f8c4c28948047584d39851f4e2b6d812f6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT.PDF": {
+   "size": 160280,
+   "blob_id": "c76f94e9351e20797d1cc284b01ff3bea1832c22"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Marketing/Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT.PDF": {
+   "size": 162932,
+   "blob_id": "e35f9c5b8cb1e42cd4ad87ad58a1d45140975a93"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT.PDF": {
+   "size": 46840,
+   "blob_id": "4ab53bc90bceffd7451f6a14289c5c8bdcee1717"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement.PDF": {
+   "size": 399777,
+   "blob_id": "2f5ccdabc508f4e4bc022c1d63656846ddd3ebba"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT.PDF": {
+   "size": 139974,
+   "blob_id": "bc3a26c256aebe3594f4e892bf6b80d65c3d2087"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT.PDF": {
+   "size": 328203,
+   "blob_id": "7f5d14039bc58199a8937ac24ca7c928445dbf57"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT.PDF": {
+   "size": 141818,
+   "blob_id": "b256190c7532a9f343ef6c295ce9985e3400fce8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT.PDF": {
+   "size": 152775,
+   "blob_id": "66d5324d73606e2012c9255775bc782cc6022ec1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT.PDF": {
+   "size": 90813,
+   "blob_id": "50105fbb86048eaf595a66cdb33ddf53c03cfbfe"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT.PDF": {
+   "size": 291223,
+   "blob_id": "cf8d07c7f8447aa44172acd70d90520d90f6bb0b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc..PDF": {
+   "size": 36988,
+   "blob_id": "113f6a62c9e58f44a085d571b92d536108affda5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Promotion/CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT.PDF": {
+   "size": 58860,
+   "blob_id": "8082432021cadfe086354c45f957c40ee797e4c8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Promotion/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.PDF": {
+   "size": 306155,
+   "blob_id": "c3e82881288ffe5a974d91d37f4c11c1b4c4795c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Reseller/ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT.PDF": {
+   "size": 61336,
+   "blob_id": "727a49b968797debdfa4e3cb22c32076a112346f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Reseller/DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT.PDF": {
+   "size": 152791,
+   "blob_id": "608ad9086f7140b842eaceef2b844e8fd75bb85b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Reseller/WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT.PDF": {
+   "size": 107633,
+   "blob_id": "5093761819a41e46a0d2e85af936b647b7aed31f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT.PDF": {
+   "size": 115192,
+   "blob_id": "852fc1b742f4d204e30b3f877f876a7e9cb4ab44"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.PDF": {
+   "size": 185324,
+   "blob_id": "a8273e940fa66e6b730e8c993cef3dd955934f5f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/MERITLIFEINSURANCECO_06_19_2020-EX-10.(XIV)-MASTER SERVICES AGREEMENT.PDF": {
+   "size": 145610,
+   "blob_id": "e4a156db10ae2ff7574c21a8711346eb0d91f67c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT.PDF": {
+   "size": 51080,
+   "blob_id": "d880fbbae8c34b5b7aae2f8135b8e0686f24254d"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement.PDF": {
+   "size": 154631,
+   "blob_id": "fe72e98fc0f7107ea6ed851593bf91069949ae0c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT.PDF": {
+   "size": 115645,
+   "blob_id": "7fac12541e4f4038e4232d9b9a057476132bd7a8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT.PDF": {
+   "size": 81977,
+   "blob_id": "eb34dc211aab4119946d6ccf215e89fe78d13247"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT.PDF": {
+   "size": 134418,
+   "blob_id": "1c976390a913e71ab350caa395c9cfe27dc96748"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT.PDF": {
+   "size": 101359,
+   "blob_id": "2deae876977ae88d5d931695821a3b31770a31f0"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT.PDF": {
+   "size": 109026,
+   "blob_id": "34717ae0cb1b8bc50ff84fdcd971b2b6a5aebc74"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT.PDF": {
+   "size": 164711,
+   "blob_id": "8af27f421d04f03d47d748559f7bfcd2b1011671"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.PDF": {
+   "size": 132401,
+   "blob_id": "93f22f59d1c89ace8c44819f0092f98eb7642336"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT.PDF": {
+   "size": 111850,
+   "blob_id": "f5a3f4e4a3dea69591c2f06faa338ae7380d5b5a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Service/WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT.PDF": {
+   "size": 231644,
+   "blob_id": "31645337c77e28c458014779357a54e4ef39d802"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/CURAEGISTECHNOLOGIES,INC_05_26_2010-EX-1-CORPORATE SPONSORSHIP AGREEMENT.PDF": {
+   "size": 33182,
+   "blob_id": "695efe624697396e08d377346280d0d6aca3c414"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 48782,
+   "blob_id": "4d4896efd65ddcdd58dff2a9b8a78389dadeb0dc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/DRKOOPCOMINC_04_21_1999-EX-10.28-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 73417,
+   "blob_id": "ec5e70ea74172750aab902f081abfb26508a425c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 75017,
+   "blob_id": "0a54a27be2a55e0026c1c712ad99649ebc538850"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/HYDRONTECHNOLOGIESINC_03_31_1997-EX-10.47-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 62274,
+   "blob_id": "e00712c1817e601f528d9941b9c8f0e105c78800"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 228246,
+   "blob_id": "d00adbb06edb8de9cdc458bcbea91346b7cc91cc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 59481,
+   "blob_id": "20fb90f5304e596e5d0cca0b086ae469c101dbcd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 54584,
+   "blob_id": "e573e12043b650f6ae74f278d39319e3b0dd3b77"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/LOOKSMARTLTD_07_20_2012-EX-99.(D)(I)-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 65815,
+   "blob_id": "c58f34d201f263c0f9c6a1e0eb6be5e4237088a9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 58974,
+   "blob_id": "4f400ad73599bcab043c562ea1bce90f3de04318"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 76346,
+   "blob_id": "f140e0ad547ad983f3751c001514a03e2b22937e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/NATIONALPROCESSINGINC_07_18_1996-EX-10.4-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 66891,
+   "blob_id": "49043b19d524391f0af1b473982f66ebcd7b42b2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 72043,
+   "blob_id": "227d6255ec4a6dbd0705152cacb75891affa8fbd"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 42813,
+   "blob_id": "c41750e6be517e3ae712394807f1b3af2fccbe11"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 51888,
+   "blob_id": "1dd19999000827fb4cb00538758263933c5689d7"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 133614,
+   "blob_id": "2d0ecf3a51e50371f88148cd33e2de2ab86489fc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/SONUSCORP_03_12_1997-EX-10.11-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 67859,
+   "blob_id": "ee7cb664940ef949f7778f562799fc9a8e6ccba2"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 46496,
+   "blob_id": "819bb0efec2322aaf4c1dac98a20394fa1d0756e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 100981,
+   "blob_id": "63bea3cac7ba9303f9c4b3c922b7f0750223085f"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/VNUE,INC_07_10_2015-EX-10.1-SPONSORSHIP AGREEMENT.PDF": {
+   "size": 130116,
+   "blob_id": "ea4c780360db151209ce7e01d51ae7d8b5317359"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement.PDF": {
+   "size": 106641,
+   "blob_id": "44f8a66b5329433f4b26c94d30af2798cdf6317e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ADAPTIMMUNETHERAPEUTICSPLC_04_06_2017-EX-10.11-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 376266,
+   "blob_id": "a412f3f4f5e8d719d08ad0a0cdf73784d9d5d96e"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 86737,
+   "blob_id": "b72dae8642f6859e81aca968a919543a476ef416"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement.PDF": {
+   "size": 69347,
+   "blob_id": "5c72de08bd30087dcc824b26a91d2c65b06ec6d9"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/COOLTECHNOLOGIES,INC_10_25_2017-EX-10.71-Strategic Alliance Agreement.PDF": {
+   "size": 99586,
+   "blob_id": "d5bf443353b5c50529686089484a351acb3421f8"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 83359,
+   "blob_id": "2005e686e600a042da8b83befcd94ff6ade25f23"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ENTRUSTINC_07_24_1998-EX-10.5-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 72980,
+   "blob_id": "b4eae0dacbe13bc0be47702dd6bf803af74307df"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 125249,
+   "blob_id": "74d4d3d13614c99bf9ee41ecc3d386914744c3be"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 154061,
+   "blob_id": "1d23ef02669b7d5ca1e590b30858849746e31320"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/GOLDRESOURCECORP_12_11_2008-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 171967,
+   "blob_id": "079cde835258a8bcae85ec31a5e339ccc74a3061"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement.PDF": {
+   "size": 103419,
+   "blob_id": "2be77c01a0a2f9c10773d498b23e8bc52675e564"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement.PDF": {
+   "size": 88472,
+   "blob_id": "920b4609edae66a45115e98400cd3ed877ecb2e4"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement.PDF": {
+   "size": 170833,
+   "blob_id": "a5e1f4b6141d2b5d8ab647774a984218e0d5c9c5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/IOVANCEBIOTHERAPEUTICS,INC_08_03_2017-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 186508,
+   "blob_id": "d3b438f7c4c9fe02a86cd0d20f2e049b66319d82"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 1778356,
+   "blob_id": "a7784cae4f046cd457bc8f23805246d8754d83d3",
+   "lfs_sha256": "21ea1dc2281ef02e36596c84b3b8bbc9a908a0d5b51a04ab9bad03bb3cf17f60",
+   "lfs_size": 1778356,
+   "xet_hash": "9b5b70e7e6c2c4a4fdbf02760106df51917cf6c650f4a60d6959d7c56bb1adc6"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 130071,
+   "blob_id": "b64112e159b9a940c9feeac6d0204bc608f4e41a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 94305,
+   "blob_id": "41874c49659e28a72f3ae236b260bacb9c934471"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 126379,
+   "blob_id": "abfa2e3385606ea68f58d3f93cca810666b6c4be"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/PHLVARIABLEINSURANCECOCT_08_17_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 168354,
+   "blob_id": "d333f738e1ee5fffa322915ee65bc9f9f7a71a2a"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 249262,
+   "blob_id": "6625622e20e4d034afbcf809f3d67118e3e20a46"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 115310,
+   "blob_id": "aab1467883194097f994ee29aa23ecd5c17ca12b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ROCKYMOUNTAINCHOCOLATEFACTORY,INC_12_23_2019-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 250949,
+   "blob_id": "fecdf9da20ff584b41a4695bc4aa6674a70c75d5"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 183950,
+   "blob_id": "1dd239afe9f73f6ef5aac39c66aeee0be8c86aa3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/TURNKEYCAPITAL,INC_07_20_2017-EX-1.1-Strategic Alliance Agreement.PDF": {
+   "size": 94298,
+   "blob_id": "255bf50fe02db82cdf5028dbfff443abd3490cd3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 169493,
+   "blob_id": "5c0ea1a7518654ade5777cd7d396d1f9a8965bfa"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/VIRTUALSCOPICS,INC_11_12_2010-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 97891,
+   "blob_id": "7e2d44c7ca4ac068e145e88f0210923bc3eb55e3"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 143705,
+   "blob_id": "cc55da6c5709934e57f50b836c13f2b76642e516"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.PDF": {
+   "size": 96318,
+   "blob_id": "6eefef0c427e63b5ff3b40b2ea5c12dfe6c80e7c"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT.PDF": {
+   "size": 157336,
+   "blob_id": "d84888833641a236b26c556fa190b2247cd4ac68"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT.PDF": {
+   "size": 200511,
+   "blob_id": "a42a0a0d41f0474f5149cb5b015b17566cfb68c1"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION.PDF": {
+   "size": 163344,
+   "blob_id": "560dfaaadf66cffd2f6cba193893af9de4503615"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement.PDF": {
+   "size": 256932,
+   "blob_id": "e4ee89c55f58b788d8f6a88bfa71cab9427bdb03"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.PDF": {
+   "size": 163456,
+   "blob_id": "dfcd563ed1be7aa14502ad34e671ee763ee459dc"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT.PDF": {
+   "size": 83089,
+   "blob_id": "748074ea093306068b586644d8f322a496abc679"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT.PDF": {
+   "size": 232468,
+   "blob_id": "6392d047be0bb5cd15123654dbb29eaa3f0ef1ff"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Supply/VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT.PDF": {
+   "size": 272163,
+   "blob_id": "3d45a15dbb464020d08f604bba3c5ee7449c929b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Transportation/ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT.PDF": {
+   "size": 229451,
+   "blob_id": "c776b4a78d1f09b4255051a3a119fb430274fe53"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Transportation/ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT.PDF": {
+   "size": 103509,
+   "blob_id": "d44d2a0827486c27404e52a730767112d899ff7b"
+  },
+  "CUAD_v1/full_contract_pdf/Part_III/Transportation/MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT.PDF": {
+   "size": 91115,
+   "blob_id": "5d490fbad6f6ffbea8abbdd3f9470c39628169a9"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT.txt": {
+   "size": 26346,
+   "blob_id": "6078257eadbb7ae2797faf22136f3890167a8a0e"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT.txt": {
+   "size": 89564,
+   "blob_id": "3c2c1e8b7bf8543d40d9c7bbbd602a053f43a6d5"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT.txt": {
+   "size": 24632,
+   "blob_id": "99c707981d2ab62dad1a9517b31a99d05ee77eac"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement.txt": {
+   "size": 70444,
+   "blob_id": "098495fa5ef431709024f328d920658ad0b14ee3"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT.txt": {
+   "size": 39727,
+   "blob_id": "c72a774b3ae0ab28ddc7e91e743c48e8cfe1a5ab"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT.txt": {
+   "size": 23999,
+   "blob_id": "d1b21a2aefcc5d6d43a44af93e54e5f0092872a9"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT.txt": {
+   "size": 19351,
+   "blob_id": "aa96513f20922877fc838c4ec73111f900218580"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT.txt": {
+   "size": 40522,
+   "blob_id": "ad52b176f7f5fc86e2e76943c5967056e1a03172"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT.txt": {
+   "size": 67122,
+   "blob_id": "a368f59091e4cc9d5a5c781a68bb0b0950b71bd5"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT.txt": {
+   "size": 24151,
+   "blob_id": "8fcd076c663be6bbfd299b980db649c52508d26e"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement.txt": {
+   "size": 168025,
+   "blob_id": "25bc274db30ff3ca94999f35f834f9df7f4b9def"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement.txt": {
+   "size": 35525,
+   "blob_id": "f2f74676dc11e2df826e3a8f3ea37bd8d9239e09"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement.txt": {
+   "size": 37799,
+   "blob_id": "9e4b0d874faebf6017ef55afed79c93d44c1d8d9"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/Antares Pharma, Inc. - Manufacturing Agreement.txt": {
+   "size": 106794,
+   "blob_id": "e3c32b29d3448f1a4615bf4e7fe50650da3fc90d"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.txt": {
+   "size": 16773,
+   "blob_id": "20ee3c7ddc136ed531400ed6a0eca3104617f7fc"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement.txt": {
+   "size": 18069,
+   "blob_id": "231dbc2c530a7058f8bf10079170b099bbb5224e"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement.txt": {
+   "size": 228965,
+   "blob_id": "b4c94c86884e0d2b203ba52543e9982318433b7a"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1.txt": {
+   "size": 233309,
+   "blob_id": "bda2ce3f04f909de23b29a9f4098c89328ec624b"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2.txt": {
+   "size": 16891,
+   "blob_id": "9d108adb76fbcdda6343dea894dc2d6e64052fe0"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..txt": {
+   "size": 112449,
+   "blob_id": "40f195fa9a8dd7ea79ed11ee51391a29c4baf4fa"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement.txt": {
+   "size": 2010,
+   "blob_id": "e827d9db4e6353b291ffb7d3201920f991cc1d7b"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement.txt": {
+   "size": 188693,
+   "blob_id": "873129f6bd2341675e8aa1cf90337ade923faa24"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT.txt": {
+   "size": 37887,
+   "blob_id": "ac2d46b3a8eb57df6849995b9b89281c63c03990"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt": {
+   "size": 57041,
+   "blob_id": "59c6a79e96ae5e1e06dd199232864cf42a4965f4"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT.txt": {
+   "size": 79084,
+   "blob_id": "bd9996064591f5e8a34afe3348ca9b42ceed8dba"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT.txt": {
+   "size": 32680,
+   "blob_id": "7fb5fbc58443688a5e60c733895d278fc0a66c3d"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT.txt": {
+   "size": 161630,
+   "blob_id": "ae4a246fd7eff0f523abe98e40cc717064ff778f"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT.txt": {
+   "size": 21454,
+   "blob_id": "2b767b806835c59e7c14377f24163724968e76b5"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT.txt": {
+   "size": 15176,
+   "blob_id": "3f74194b95562806978b1850854aa098d4a7412f"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement.txt": {
+   "size": 335519,
+   "blob_id": "3db1145190cc5cb2fd2a4594948f3fc2fa580c10"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement.txt": {
+   "size": 27744,
+   "blob_id": "6ca4947a0b361c0970164603622639939eda60a7"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement.txt": {
+   "size": 13506,
+   "blob_id": "1da37c761a7102cb897d88c60d13bc2493ece227"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT.txt": {
+   "size": 62324,
+   "blob_id": "fdeff7b1aa223c668576f4f8549b8ccb95fb8c5a"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT.txt": {
+   "size": 36602,
+   "blob_id": "4a9a3d8ba13ef4cf5daa34775fd5571dcc11ddc0"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT.txt": {
+   "size": 25288,
+   "blob_id": "805be254cd11d0ccddf0ad928f60a0462c517cbb"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1.txt": {
+   "size": 165343,
+   "blob_id": "631fd135a2ff8e9202c3af7de3ccd4cbf0f3b676"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2.txt": {
+   "size": 2819,
+   "blob_id": "5ca988ce27ba075a4fce80c9201b905c8ffb9047"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement3.txt": {
+   "size": 1707,
+   "blob_id": "f5438e7e84be1d5b4349de24f2cc9a9d0eb130fc"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4.txt": {
+   "size": 5337,
+   "blob_id": "62cb98b94935ba8d2fcc023bac74cd3f2fc1f0a0"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement.txt": {
+   "size": 62170,
+   "blob_id": "7a750e53471b42d78b325993657c524c75fc826c"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement.txt": {
+   "size": 49191,
+   "blob_id": "9bff0262d83ab8b2c2a496cd1ba711c918fc03f8"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT.txt": {
+   "size": 45847,
+   "blob_id": "e4ce7fe4714507cc38ec33753f249672fbc08826"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement.txt": {
+   "size": 63218,
+   "blob_id": "40dbfe1d209bc3c18e4b342e0dde3ad0e378ee52"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.txt": {
+   "size": 28984,
+   "blob_id": "7b89300089636d91710bcf1201f302baaeb97735"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.txt": {
+   "size": 159495,
+   "blob_id": "16d88fa0ab2e1657179d1b5f7a19833d03569207"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT.txt": {
+   "size": 12555,
+   "blob_id": "2689bb31a971c70010cce8fbd1724fb9030c2495"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT.txt": {
+   "size": 8599,
+   "blob_id": "5f8a2962d90803cd56fb786e93401082e6bfb915"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement.txt": {
+   "size": 14171,
+   "blob_id": "7670aacce700b254518fce379750ec8ac60eff69"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement.txt": {
+   "size": 109015,
+   "blob_id": "a0bae6472aec6eb6e34338b9dc18508cfbe5746a"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.txt": {
+   "size": 175617,
+   "blob_id": "eb5b6c005e45a9d4f95e512c024c04f2a42b4232"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement.txt": {
+   "size": 82964,
+   "blob_id": "a55038e2b4fac242720d9fc56db47626aaa93632"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement.txt": {
+   "size": 47935,
+   "blob_id": "21cf88d8dceed8e906ba29baa096f7fe565e847e"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT.txt": {
+   "size": 45484,
+   "blob_id": "484815ea30fc6a061cfb1b921d32dec764105709"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.txt": {
+   "size": 81927,
+   "blob_id": "c0feee8f442a529697aacb78ca433be90b1f99de"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT.txt": {
+   "size": 60983,
+   "blob_id": "c101181f60ce828221bdc8e2ed487029c8613491"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT.txt": {
+   "size": 44722,
+   "blob_id": "a9419696d19fc864a1658924a2d67c64e726fd5e"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement.txt": {
+   "size": 18104,
+   "blob_id": "fcdf908320478c1175437bc218d170714b099578"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement.txt": {
+   "size": 64192,
+   "blob_id": "b6903b0c67af9e27f370c09fb133e51fdf0df0ab"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement.txt": {
+   "size": 17300,
+   "blob_id": "de3c5d2853bd78e4468f8221e2dfd247ceaa36f5"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement.txt": {
+   "size": 65652,
+   "blob_id": "1806aeb60c74a310bd032d0fa7123a53adeb560a"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement.txt": {
+   "size": 30050,
+   "blob_id": "e7c681d64e4b8ec795e1344763d61213b96ed21a"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT.txt": {
+   "size": 11047,
+   "blob_id": "2f4968f008ca44638b1826b99afa7cc991819f2d"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT.txt": {
+   "size": 5466,
+   "blob_id": "429e5f623c80f9beebb1429906d4f2907db2402b"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT.txt": {
+   "size": 37834,
+   "blob_id": "486fa8cdb9d9235053cd672b5dfd7f2ee10be3a0"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION.txt": {
+   "size": 40601,
+   "blob_id": "70e6579d7d2af7e040857d954f76db13104d8b46"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement.txt": {
+   "size": 30332,
+   "blob_id": "65c450e66727a9e5a9b4fea1c514313e7dcae26c"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement.txt": {
+   "size": 6341,
+   "blob_id": "ef0a1da15bf46dd84e8add05e05d6cfa58b63781"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement.txt": {
+   "size": 26780,
+   "blob_id": "d8b40961fe815b47f96ccfe722583b1abb27be7c"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement.txt": {
+   "size": 32502,
+   "blob_id": "5a7f2ca3512249a714ccd798fdfa5c31f8b131d7"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT.txt": {
+   "size": 1660,
+   "blob_id": "9b796344d40419060b9fabccbc35ce7bea4343ff"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.txt": {
+   "size": 20805,
+   "blob_id": "aa9d4f806b44c4a178771b4116e5fc11f66e0cb3"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT.txt": {
+   "size": 229725,
+   "blob_id": "7f49825e904a03f723fb89b13f150f9acf79e79f"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT.txt": {
+   "size": 5713,
+   "blob_id": "2c5c1b336692051f8a430d7944b3e078335c9dcb"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT.txt": {
+   "size": 50835,
+   "blob_id": "28693d46432168afe26344c188293bbe9e6882fd"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT.txt": {
+   "size": 27015,
+   "blob_id": "fad32960d2dcdc614bc721f4236a4580cef05d65"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement.txt": {
+   "size": 39625,
+   "blob_id": "72c6cc8e5fc7fa6944d7bd8169cd9de97e5a75f4"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement.txt": {
+   "size": 45257,
+   "blob_id": "546e645d377566ecdb620204d67080a102231b24"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement.txt": {
+   "size": 3474,
+   "blob_id": "dcc2cf07e06a7b080ebfb9f0a8bf6e4005ec6cad"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1).txt": {
+   "size": 148691,
+   "blob_id": "d727b07978e5a08f13989ae9962e1aa88567e3f7"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement.txt": {
+   "size": 73708,
+   "blob_id": "b9e4cb642cca384bc78dd5920390f19ad46602e8"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT.txt": {
+   "size": 30968,
+   "blob_id": "50e7cee5cb49c97990417e847f03b1c579d9b6cf"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT.txt": {
+   "size": 11322,
+   "blob_id": "fc4e8adff3ce18ee7c6b6f9b3f04e4811d5e79e5"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement.txt": {
+   "size": 249562,
+   "blob_id": "d6b6682d47ad0ed05cc5f2594349b652c2a27657"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt": {
+   "size": 22294,
+   "blob_id": "26eaa0f36729b802c24544b401c0ddaa8f93efe4"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt": {
+   "size": 70625,
+   "blob_id": "3d19edfd8cfed776f4869aa6d1a3e8396ffe79dc"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT.txt": {
+   "size": 70664,
+   "blob_id": "da18fcc3f0909e89b7b30ccf4125494e9bae4d2f"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement.txt": {
+   "size": 8288,
+   "blob_id": "fd3164d0cd443f8991612d61be70008d4fcd6fdc"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT.txt": {
+   "size": 116873,
+   "blob_id": "2c311772d194599a2f30cf118d340ec5f75fd583"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.txt": {
+   "size": 37970,
+   "blob_id": "ba0340fffeb7a3c58eb7b785c1e8058737166afd"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement.txt": {
+   "size": 52977,
+   "blob_id": "28cd9d6211bc6768341d4b3a838248c3807db3e5"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement.txt": {
+   "size": 12260,
+   "blob_id": "a98590acc002862b339da6b53b0b283b0c1b5084"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement.txt": {
+   "size": 47639,
+   "blob_id": "e7d867aa877fff753d52eb822f6deeffcc415d89"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement.txt": {
+   "size": 39592,
+   "blob_id": "28221a391544c590121a386a68bc69cc3edceca3"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement.txt": {
+   "size": 23845,
+   "blob_id": "b9c1c7048ad7a6f3624a1673a3933132ce848235"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT.txt": {
+   "size": 15590,
+   "blob_id": "c3bcd415ca9cfec8686495a4e53d39880d9e7a53"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT.txt": {
+   "size": 18417,
+   "blob_id": "08a66650eb5ec25f1fc41f043e529f5be58f9780"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2.txt": {
+   "size": 7600,
+   "blob_id": "bd090cc2936218eaeb0a3d157bc21f29e4e79d2f"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/LECLANCHE\u0301 S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT.txt": {
+   "size": 20411,
+   "blob_id": "714be8d396ee0bba5e5d5a94b63398140604ac5c"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT.txt": {
+   "size": 54290,
+   "blob_id": "91dfc6f9e4cf7999131410fbea8018b6bede8c42"
+  },
+  "CUAD_v1/full_contract_txt/Part_I/LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement.txt": {
+   "size": 46358,
+   "blob_id": "cb1302de60e727333f9786bd893289e55de13230"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT.txt": {
+   "size": 117478,
+   "blob_id": "8e007b86db32ad554b492931f64a8bcee566a709"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT.txt": {
+   "size": 15540,
+   "blob_id": "daac0e5545871e2dfa265f9184374936660f75a2"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement.txt": {
+   "size": 11475,
+   "blob_id": "2ed1fbbde539ba7d4bca26342fc6d205f60a86ec"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.txt": {
+   "size": 163232,
+   "blob_id": "be5444a55e0e597c10470287fbcafa98d4936bcc"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT.txt": {
+   "size": 13995,
+   "blob_id": "b9ba130863c1629119b93508f808ab11378d6fb2"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT.txt": {
+   "size": 49925,
+   "blob_id": "7af0a51a5e4fa4bd2b4283c53b71ec116d1def42"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT.txt": {
+   "size": 57747,
+   "blob_id": "69d6f29dfa7a263bbdae9c216183f6b0ca9125f1"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.txt": {
+   "size": 249359,
+   "blob_id": "7690617baa7646f249cdd32ed389bd123073e58a"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MSCIINC_02_28_2008-EX-10.10-.txt": {
+   "size": 11770,
+   "blob_id": "90cdfac7ff0150bff12ccb54ec0ea61113ef46e4"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement.txt": {
+   "size": 73599,
+   "blob_id": "15853079078e809f94bdd960bee633011765dab8"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MetLife, Inc. - Remarketing Agreement.txt": {
+   "size": 111249,
+   "blob_id": "876b3caf310ea22fa751703cec4bee016edd1900"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement.txt": {
+   "size": 16162,
+   "blob_id": "62c6d98df98cc527c4b433df35f31873d6081294"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement.txt": {
+   "size": 8321,
+   "blob_id": "46cc5d5c5aec68a6e624644f4ae6fc7236602134"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT.txt": {
+   "size": 49518,
+   "blob_id": "f76f1f1bfbebccd03bd0c016c1be1614e88a6560"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT.txt": {
+   "size": 48643,
+   "blob_id": "9248c657bd07b1cf14b3077156d594cc03a4fa6f"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT.txt": {
+   "size": 1081,
+   "blob_id": "de50d1f6fc3cee2984a97e6f5a06e778950c7056"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment.txt": {
+   "size": 21994,
+   "blob_id": "b196fc3f40b9dd6b0b5aeccce8339ac17b37bb80"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR.txt": {
+   "size": 8113,
+   "blob_id": "a619de4c0270499854c4d85f0ecb940ee0c50066"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT.txt": {
+   "size": 41501,
+   "blob_id": "16711c4654880ea4ee9b9441943bf872130d4a2e"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT.txt": {
+   "size": 148163,
+   "blob_id": "5b1a5c6183756266872c7a4bc3bf284c39da4ffe"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NUVEEN - REMARKETING AGREEMENT.txt": {
+   "size": 70827,
+   "blob_id": "97f4218bc8f6ef030934d410ed1802f9a63dba0d"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT.txt": {
+   "size": 6840,
+   "blob_id": "76680f48bfaaa2e74835551f1397de9ff6d4d48d"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement.txt": {
+   "size": 20133,
+   "blob_id": "f84a50f90eb37fea460d9e9329ed0d5b41094eae"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT.txt": {
+   "size": 58860,
+   "blob_id": "f1dae24088c1e04cdf3e42012e4342c590da6fc3"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt": {
+   "size": 61392,
+   "blob_id": "b079f4fdd95e009f28d8c7d72a2b86fceb5faba0"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT.txt": {
+   "size": 20983,
+   "blob_id": "151f1abe0466a67b141c870dc1acf7e1b3487607"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT.txt": {
+   "size": 18445,
+   "blob_id": "26e687ff48b8e07eb0b4346a7d69e4b167232a77"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT.txt": {
+   "size": 4066,
+   "blob_id": "de369b8ccf837f9612f3bb321e5f8ad8851519b2"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT .txt": {
+   "size": 145181,
+   "blob_id": "1a45b84233506a642b571c973e9c63893453f159"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun).txt": {
+   "size": 22281,
+   "blob_id": "52b65a8b45ef720cbf8b116b7aad95638eb44839"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT.txt": {
+   "size": 23282,
+   "blob_id": "3824a57140373a89356baa64fb43c6ef57e4d25f"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement.txt": {
+   "size": 18142,
+   "blob_id": "ffce13e5a59c21783fa95a684cc9c85caff2a044"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement.txt": {
+   "size": 14764,
+   "blob_id": "49dcd9f046d5c4315d40973da03356c1e8a9012f"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt": {
+   "size": 68204,
+   "blob_id": "d0c7d9b6caffad23cbc4691bdcce85102ab3ec2d"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement.txt": {
+   "size": 66261,
+   "blob_id": "c6776494013e6eb80ac54bf5a5a165c41541ac06"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1.txt": {
+   "size": 16693,
+   "blob_id": "7c3987f1db08d65016cb8d5bc3f4d40837168445"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2.txt": {
+   "size": 32094,
+   "blob_id": "9ad29db882b4f4b95f21b04d0eee69a584d59039"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt": {
+   "size": 52022,
+   "blob_id": "b33070c4fd37756c2e1072199b099f5d275666f6"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1.txt": {
+   "size": 152654,
+   "blob_id": "4b3804dc7caff3bad786d1386d3413d5bd08f4f3"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.txt": {
+   "size": 6772,
+   "blob_id": "0a03eff4d4d0886e8fc540a3523e2f079c764772"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement.txt": {
+   "size": 291903,
+   "blob_id": "4549fc9891744fdcf3abb349bc9438b0446b0466"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement.txt": {
+   "size": 6323,
+   "blob_id": "4d41d0fc74f3dd0cfb29468ab8fd11c1c81c830c"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement.txt": {
+   "size": 29599,
+   "blob_id": "65ce82e6da331892a27fa9c68c5137bf115bec60"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt": {
+   "size": 14979,
+   "blob_id": "651f9efaf95eb8e6ce2c8d73f522b71661f7f231"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT.txt": {
+   "size": 645,
+   "blob_id": "b3313f02f0375090d33c9aa2d362a61f42ca47a2"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT.txt": {
+   "size": 37103,
+   "blob_id": "92416f323080e35a254ad00e7f647d48e6ea833e"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement.txt": {
+   "size": 34462,
+   "blob_id": "3df1fe16f4205f8e69cb827f5045acc971cd8834"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ReedsInc_20191113_10-Q_EX-10.4_11888303_EX-10.4_Development Agreement.txt": {
+   "size": 28343,
+   "blob_id": "1501dbf0c62cd9185680a78be7aff219e071613b"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement.txt": {
+   "size": 61710,
+   "blob_id": "479d5c6017dc7c8ee246c20416ee91cbddb2196e"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement.txt": {
+   "size": 113984,
+   "blob_id": "d99d49a5be71d7ac2d3bd7edbe589c474776d1cd"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement.txt": {
+   "size": 5171,
+   "blob_id": "76627ed05b83fa9a07ae8a3c6133ae24ea52fbac"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement.txt": {
+   "size": 122908,
+   "blob_id": "bb13b5a854d3492c1fffbd1f9da53ea99e0684d9"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT.txt": {
+   "size": 9700,
+   "blob_id": "eb2cdd10f9159b2c955b50d192dd582ea44ed81c"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement.txt": {
+   "size": 73926,
+   "blob_id": "224a6a1836c3d4f173cd69c303373dbf987e8ff2"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT.txt": {
+   "size": 20121,
+   "blob_id": "557960acec1dc62af546ed96d55779e5371e5931"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement.txt": {
+   "size": 8380,
+   "blob_id": "00bba5cc0f912faf6a7d9fd2fba086ebee91f106"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT.txt": {
+   "size": 33439,
+   "blob_id": "d7fc89e3b0cdf3fbe45e1b493ca50a7b52c2e3af"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules.txt": {
+   "size": 33577,
+   "blob_id": "f12aaf727aa53f71f1b4a990ccb14832b310df77"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.txt": {
+   "size": 27714,
+   "blob_id": "19ec3cbfc8fc584d19defe9bf730a5650360981c"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT.txt": {
+   "size": 17713,
+   "blob_id": "1d43ecf26709bbe586b1bb333300dcb3fbae4f7b"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT.txt": {
+   "size": 27725,
+   "blob_id": "7faab0c8e6745f3757a109b8421492c66c98bfff"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.txt": {
+   "size": 117803,
+   "blob_id": "e89f6d04cebb9e7339aa552a61a844a0ba6d7b08"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement.txt": {
+   "size": 2935,
+   "blob_id": "a5a3407c60677040e26030cce82014b6f5dcd9bf"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1.txt": {
+   "size": 84406,
+   "blob_id": "381d0594136edcb7944155291bec264d78f737e7"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2.txt": {
+   "size": 13332,
+   "blob_id": "4f6fe2716d0e5352038e252f6d1a55bf6d0ca616"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT.txt": {
+   "size": 23896,
+   "blob_id": "e8f8f9f3ab93af82119c4d0a2a4278f51b126606"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/Sonos, Inc. - Manufacturing Agreement .txt": {
+   "size": 109227,
+   "blob_id": "efed0aa363864ffa83f10437841febae8e6a1de4"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement.txt": {
+   "size": 22744,
+   "blob_id": "adc9aebbee39ed34da8ec77d828380fa9b001e78"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT.txt": {
+   "size": 94266,
+   "blob_id": "1c28a3dabc74f9146972b9d4cc8fbee77df39b36"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT.txt": {
+   "size": 95198,
+   "blob_id": "b27991f2e5462dc7d8787a080f617099a5735815"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT.txt": {
+   "size": 17917,
+   "blob_id": "c50dcd49500ea96e07987e827413a7342429ba81"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement.txt": {
+   "size": 6088,
+   "blob_id": "002ff60cd5b4ce11c2c73abe8f35788c00407209"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement.txt": {
+   "size": 4871,
+   "blob_id": "326bfb52072a757cb7daca2884bd5148b5790c3d"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement.txt": {
+   "size": 32321,
+   "blob_id": "1da9e3d27be960af25b5339b1169cf774b0e92a5"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.txt": {
+   "size": 112387,
+   "blob_id": "c7d95359f06c9bd22c872d4459ffe7328f792d6e"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT.txt": {
+   "size": 37219,
+   "blob_id": "239de95bee43bf17685597f529501caee739e621"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT.txt": {
+   "size": 52272,
+   "blob_id": "50e48ecc206e945e8d39ed868cde2855d53527f8"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement.txt": {
+   "size": 225639,
+   "blob_id": "21c415b582daf3001359c428224200de7857ee4c"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2.txt": {
+   "size": 26115,
+   "blob_id": "bb2feae60d7b5530db4c763afdeb6db9f3d9c034"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VAPOTHERM, INC. - Manufacturing and Supply Agreement.txt": {
+   "size": 75632,
+   "blob_id": "08ff387eea09f28055060d4fe188782a54543a32"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT.txt": {
+   "size": 15202,
+   "blob_id": "dd294b4ea5ffa35dade1cc060d83732d9bbfe453"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT.txt": {
+   "size": 8259,
+   "blob_id": "93d7d8b452f98ff007307ce0163f51a0639ffaac"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT.txt": {
+   "size": 102024,
+   "blob_id": "25f0eaeefbf93ec3d033f60602dcfc84afd40c2f"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT.txt": {
+   "size": 57259,
+   "blob_id": "4ee49f70853524c23cd30c8538d4961eab25490b"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT.txt": {
+   "size": 78033,
+   "blob_id": "6bfc4a736347a6570f868bb3133d9c2c6057df2e"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT.txt": {
+   "size": 1194,
+   "blob_id": "66a906c2d9ae720d3459b14faefc20de287a52ff"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT.txt": {
+   "size": 3493,
+   "blob_id": "7a5f2580abb31c93c99ba50ea7606b58209e9c2c"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement.txt": {
+   "size": 289660,
+   "blob_id": "6fbfde04f6aaf97f5fd71b3ff338784724af799f"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT.txt": {
+   "size": 29724,
+   "blob_id": "e098cb67a4ac2bbde4fcbc1394260a3746a98666"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt": {
+   "size": 40442,
+   "blob_id": "78a2830bee7f70de4d822081d8e9ff5f8948a963"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT.txt": {
+   "size": 19257,
+   "blob_id": "f145a9dde8acf48d03ae846be6eeede1c58aed6a"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.txt": {
+   "size": 37683,
+   "blob_id": "5a8eaf1b781c53a89d3be79db42f3f14ed6e511d"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WESTERN COPPER - NON-COMPETITION AGREEMENT.txt": {
+   "size": 16406,
+   "blob_id": "875de4f0c43615cae1cbc0077f67c70adaba0b3f"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT.txt": {
+   "size": 70383,
+   "blob_id": "4fb7fc519281948111bd9a31fc86628917378eac"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT.txt": {
+   "size": 84618,
+   "blob_id": "2d5db3c4943b22f40874617e2818c7a82f0443cf"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT.txt": {
+   "size": 65555,
+   "blob_id": "f776f50ff644237256bdf4836c1321bfbab4e348"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.txt": {
+   "size": 5712,
+   "blob_id": "ae5ff9cd0a9fef86a1b760d8a18d39716ca26659"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement.txt": {
+   "size": 18240,
+   "blob_id": "afa04d6425073c4f2dd5ea6660cb4bd0c39811bf"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT.txt": {
+   "size": 127208,
+   "blob_id": "a53562c56659f35954c9474206ae509428877ef6"
+  },
+  "CUAD_v1/full_contract_txt/Part_II/Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT.txt": {
+   "size": 47001,
+   "blob_id": "375853d16846042c7cfaede918dbad5e25298049"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Anti-assignment, CIC (Group 3).xlsx": {
+   "size": 111477,
+   "blob_id": "647597439af590bd7eb5571d13fac6036f4d0265"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Audit Rights.xlsx": {
+   "size": 111642,
+   "blob_id": "cd5c6219159c9566c5aea67e35662d81799eadcd"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Covenant not to Sue.xlsx": {
+   "size": 30260,
+   "blob_id": "0c5809c20bac414e118667918384bc81d81d9b21"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Dates (Group 1).xlsx": {
+   "size": 108160,
+   "blob_id": "b10dd59e036a13af8b47f5ec7ac30206a4ed0723"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Document Name.xlsx": {
+   "size": 28262,
+   "blob_id": "6509af7caa67370bdba3e88ae5666bd55d7bfafe"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Governing Law.xlsx": {
+   "size": 44511,
+   "blob_id": "fe52fdce93baba3b3935d2ef1bae764a46d3fb33"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - IP Ownership Assignment.xlsx": {
+   "size": 48042,
+   "blob_id": "8a92b4c08f673a992534fdee7cb73f164849b4b2"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Insurance.xlsx": {
+   "size": 62067,
+   "blob_id": "f4a7d9363eaf5e1e4746e82119c7228155539280"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Joint IP Ownership.xlsx": {
+   "size": 22121,
+   "blob_id": "87548b51f5fb96fca0a6a276077ed64fb0af5c97"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Licenses (Group 4).xlsx": {
+   "size": 165250,
+   "blob_id": "d479f5d249f661022b101adcf0b6d27d34475358"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Liquidated Damages.xlsx": {
+   "size": 25014,
+   "blob_id": "5ae2d36ae69c7386e0267d623a01cfe0261b6424"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Minimum Commitment.xlsx": {
+   "size": 69328,
+   "blob_id": "731f5c6341a08932d420fc07609ca2ebf8a8be9c"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Most Favored Nation.xlsx": {
+   "size": 15911,
+   "blob_id": "0139a70a8d76aa3fb5c05dca61380340bf72c3b6"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - No-Solicit of Employees.xlsx": {
+   "size": 20263,
+   "blob_id": "3170006f72e55c9314c46d973db7d2c1e973e1c4"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Non-Compete, Exclusivity, No-Solicit of Customers (Group 2).xlsx": {
+   "size": 104803,
+   "blob_id": "508f5509aec7f556add5c949b9e9d30433d35121"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Non-Disparagement.xlsx": {
+   "size": 17933,
+   "blob_id": "bf3748bf3a3dd730a20fdf9de3452e6139114151"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Parties.xlsx": {
+   "size": 77388,
+   "blob_id": "c38bb0021033aef0f8e672c4d16ca5c6ad957c12"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Post-Termination Services.xlsx": {
+   "size": 109878,
+   "blob_id": "b2fd98b87f9bf10c21900f2ffce9ed3f8f7b2477"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Price Restrictions.xlsx": {
+   "size": 14734,
+   "blob_id": "7523f4e7131ed635438949033f848265ac86d101"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - ROFR-ROFO-ROFN.xlsx": {
+   "size": 50528,
+   "blob_id": "cf82c4493a7696a4e0542690d68209a3b1d17303"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Revenue-Profit Sharing.xlsx": {
+   "size": 56610,
+   "blob_id": "d31f2d7bc28d7ea7c4b2a7930b68c71bd633a7f9"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Source Code Escrow.xlsx": {
+   "size": 21872,
+   "blob_id": "512c821c464af95e4f44d4115e743c2f302ec684"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Termination for Convenience.xlsx": {
+   "size": 36151,
+   "blob_id": "11460350c6328f0ea74c7b7e0168983d5711ed64"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Third Party Beneficiary.xlsx": {
+   "size": 13171,
+   "blob_id": "bd0b210c8045d5ca0fbe1d4724f9b73b565605b6"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Uncapped Liability (Group 5).xlsx": {
+   "size": 99037,
+   "blob_id": "f4260477b8511777c497bf95681debde6d40dc91"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Unlimited-All-You-Can-Eat License.xlsx": {
+   "size": 19940,
+   "blob_id": "e0eec18d2b9448b9fe3a92a68b8ad310b22074b3"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Volume Restriction.xlsx": {
+   "size": 32477,
+   "blob_id": "aaa2b89c44195888b81aff76034c3c468694c0a6"
+  },
+  "CUAD_v1/label_group_xlsx/Label Report - Warranty Duration.xlsx": {
+   "size": 33405,
+   "blob_id": "da0b0ee6392cdc30b7b2c67bc1b37da80a8853b7"
+  },
+  "CUAD_v1/master_clauses.csv": {
+   "size": 3955428,
+   "blob_id": "67a403374a6693971e0b976d2c18fe7f713b3a0a"
+  },
+  "CUAD_v1/master_clauses.xlsx": {
+   "size": 1025929,
+   "blob_id": "b72d9b3029a9ff9915f4c553e6b34452abab8fde",
+   "lfs_sha256": "06bbf9f99c93db719798d503829035f3b7fd4da5f6c747b30d27cd6d4b80454b",
+   "lfs_size": 1025929,
+   "xet_hash": "f77e1dd74e6e39ed0451d3c53e0eb86a0b4d1e4f1558508e4a536115eaf65d40"
+  },
+  "README.md": {
+   "size": 27,
+   "blob_id": "b187bb7e7d837a367ccd0862441947ad412c77f7"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+# Claude Code ignore patterns - prevents Claude agents from reading/writing these files
+# This protects secrets and sensitive configuration from being accessed by AI
+
+# Environment variables and secrets (NEVER access)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+
+# AWS, GCP, Azure credentials
+.aws/
+.gcp/
+.azure/
+
+# API keys and tokens
+*.key
+*.pem
+*.pfx
+*.p12
+.api_keys
+secrets/
+credentials/
+
+# SSH keys
+.ssh/
+id_rsa
+id_rsa.pub
+authorized_keys
+
+# Private configuration
+.vscode/settings.json
+.idea/
+
+# Model weights and large files (avoid unnecessary LLM context)
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Cache and build artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# User-specific files
+*.swp
+*.swo
+*~

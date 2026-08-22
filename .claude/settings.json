@@ -1,0 +1,84 @@
+{
+  "description": "Claude Code project settings for ClauseLens",
+  "security": {
+    "protected_files": [
+      ".env",
+      ".env.local",
+      ".env.*.local",
+      ".aws/**",
+      ".gcp/**",
+      ".azure/**",
+      ".ssh/**",
+      "*.key",
+      "*.pem",
+      "credentials/**"
+    ],
+    "deny_patterns": [
+      "^\\./\\.env",
+      "^\\./\\.env\\.",
+      "credentials",
+      "secrets",
+      "api_keys"
+    ]
+  },
+  "permissions": {
+    "bash": {
+      "allowed": true,
+      "deny_patterns": [
+        "cat .env",
+        "grep .env",
+        "source .env",
+        "export .*=",
+        "echo.*KEY",
+        "echo.*TOKEN"
+      ]
+    },
+    "read": {
+      "allowed": true,
+      "deny_patterns": [
+        "^\\.env",
+        "^credentials/",
+        "^secrets/",
+        "^.*\\.key$",
+        "^.*\\.pem$"
+      ]
+    },
+    "edit": {
+      "allowed": true,
+      "deny_patterns": [
+        "^\\.env"
+      ]
+    },
+    "write": {
+      "allowed": true,
+      "deny_patterns": [
+        "^\\.env"
+      ]
+    }
+  },
+  "hints": {
+    "env_setup": "Always use .env.example as a template. Never read or write .env directly. Users should create their own .env and fill in values.",
+    "secrets": "This project handles API keys (OpenAI, SEC, etc.). Keep all secrets in .env, never in code.",
+    "testing": "Tests use mocked credentials from conftest.py. Never use real credentials in tests."
+  },
+  "project": {
+    "name": "ClauseLens",
+    "description": "Grounded RAG system for commercial contract review",
+    "phases": [
+      "P0: Scaffold",
+      "P1: Data Pipeline",
+      "P2: Gold Set",
+      "P3: Indexing",
+      "P4: Evaluation",
+      "P5: Retrieval",
+      "P6: Generation",
+      "P7: Guardrails",
+      "P8: Tools",
+      "P9: API",
+      "P10: UI",
+      "P11: Judge",
+      "P12: Deployment"
+    ],
+    "plan_url": "See CLAUSELENS_PROJECT_PLAN.md for full specification"
+  }
+}

@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - LLM_MODEL=${LLM_MODEL:-gpt-5-nano}
+      - CHROMA_PATH=./data/index/chroma
+      - SQLITE_PATH=./data/index/legal_rag.sqlite
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+    volumes:
+      - ./data:/app/data
+      - ./legal_rag:/app/legal_rag
+    command: uvicorn legal_rag.api.main:app --host 0.0.0.0 --port 8000
+    depends_on:
+      - chroma
+    networks:
+      - legalrag-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8501:8501"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - API_BASE_URL=http://api:8000
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+    volumes:
+      - ./data:/app/data
+      - ./ui:/app/ui
+      - ./legal_rag:/app/legal_rag
+    command: streamlit run ui/app.py --server.port 8501 --server.address 0.0.0.0
+    depends_on:
+      - api
+    networks:
+      - legalrag-net
+
+  chroma:
+    image: ghcr.io/chroma-core/chroma:latest
+    ports:
+      - "8001:8000"
+    environment:
+      - ANONYMIZED_TELEMETRY=false
+    volumes:
+      - chroma-data:/chroma/data
+    networks:
+      - legalrag-net
+
+volumes:
+  chroma-data:
+
+networks:
+  legalrag-net:
+    driver: bridge
