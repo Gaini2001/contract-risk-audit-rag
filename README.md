@@ -1,5 +1,7 @@
 # ⚖️ Legal Contract RAG & Audit Engine
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://legal-contract-rag.streamlit.app)
+
 An intelligent Retrieval-Augmented Generation (RAG) and risk assessment platform designed specifically for commercial legal contracts.
 
 Standard AI search systems struggle with legal documents because legal clauses span multi-paragraph sections with strict boundary dependencies. Searching short text snippets loses crucial context (like indemnity obligations or qualification exceptions), while searching full multi-page documents dilutes vector embedding scores.
